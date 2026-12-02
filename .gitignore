@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+workspace.sqlite3*
+static/plotly.min.js
+tmp/
+.audit-*/
+.env
+.env.*
+*.sqlite3*

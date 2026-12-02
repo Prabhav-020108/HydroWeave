@@ -1,0 +1,1690 @@
+[
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-dry-1.csv",
+    "id": "42bf61a3-1af4-405a-b7cb-025cb55570b2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/42bf61a3-1af4-405a-b7cb-025cb55570b2/file_downloaded",
+    "bytes": 125972,
+    "sha256": "0578a867199090c4ca8f2a7103088d8b17df8a0f8ea1698a655ae09ffe74bdb2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-dry-2.csv",
+    "id": "74454daa-c65a-4603-a16e-fc7c1c830eeb",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/74454daa-c65a-4603-a16e-fc7c1c830eeb/file_downloaded",
+    "bytes": 126469,
+    "sha256": "4328d39fd80b115f90046c980aa771f04e37cc890fff4f829f75420ec83e79ab",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-dry-3.csv",
+    "id": "83158e70-d1f4-4ec2-99ba-7efb82854e65",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/83158e70-d1f4-4ec2-99ba-7efb82854e65/file_downloaded",
+    "bytes": 131758,
+    "sha256": "e8d568707ea49012b19a30c253fddd4e420becb4d49ef7b2f1521872fc6eb280",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-dry-4.csv",
+    "id": "92e4116b-2972-457c-9550-de7be05e33d7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/92e4116b-2972-457c-9550-de7be05e33d7/file_downloaded",
+    "bytes": 127830,
+    "sha256": "69bc894f375f42fdf45c4ed00087cad95d32ced7a0ced13616d4436a3c1a97c1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-dry-5.csv",
+    "id": "2b369b6b-53b8-402e-87cd-e50e3fd866f1",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/2b369b6b-53b8-402e-87cd-e50e3fd866f1/file_downloaded",
+    "bytes": 126782,
+    "sha256": "674096d5e8e9af0397a74d5c5816eb73bdf74f4e54e664a0f9f2048f732b72c1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-wet-1.csv",
+    "id": "23f15ae4-c6f4-4a92-a820-a6534e9363d6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/23f15ae4-c6f4-4a92-a820-a6534e9363d6/file_downloaded",
+    "bytes": 135217,
+    "sha256": "f5811dc3aca04c678d355609c72177a8c9d006fd4f7f1a7274449a5776ce2786",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-wet-2.csv",
+    "id": "e14a5b71-2e86-470e-8de8-8c07cd5fa4c0",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e14a5b71-2e86-470e-8de8-8c07cd5fa4c0/file_downloaded",
+    "bytes": 132590,
+    "sha256": "aa7678d6a7585ce35a21c659fc8cf31a11ba66a4390a70e67fe4d1ef2394ed71",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-wet-3.csv",
+    "id": "67c1c184-8b9f-4018-aafc-72cb8ccd6e0f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/67c1c184-8b9f-4018-aafc-72cb8ccd6e0f/file_downloaded",
+    "bytes": 439046,
+    "sha256": "614d51e3efe40db6a0594c6230ffcc64fab02ff4df419481227feb9d099cbd6c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-wet-4.csv",
+    "id": "8b82b972-df8c-4909-b1a3-3f99b314ac08",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/8b82b972-df8c-4909-b1a3-3f99b314ac08/file_downloaded",
+    "bytes": 141341,
+    "sha256": "77c5bd42db60e01719d1eac67e108c9cd35ef7452f6efd517645878a474f5dac",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-100-wet-5.csv",
+    "id": "07cebaef-887d-45b4-8973-b82263e998fa",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/07cebaef-887d-45b4-8973-b82263e998fa/file_downloaded",
+    "bytes": 575733,
+    "sha256": "e9abbce2d5d8ac025c7fcda8957ece11b8a84d034a4dcc02f28d16da0e12a446",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-dry-1.csv",
+    "id": "f73bab8c-8076-4373-b51c-b262046257c5",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f73bab8c-8076-4373-b51c-b262046257c5/file_downloaded",
+    "bytes": 139163,
+    "sha256": "d52a673b7b17eb6cce0f0653b693048d2cc156c7f0414ed88eeb9857a55d8328",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-dry-2.csv",
+    "id": "09657baa-c363-498d-94d8-9b5a03b91686",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/09657baa-c363-498d-94d8-9b5a03b91686/file_downloaded",
+    "bytes": 135915,
+    "sha256": "3c4bb1c2887bb1b12b74e54182c3d059338b7d546a079f40b29173c9a701c78f",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-dry-3.csv",
+    "id": "a60f9a6a-6a58-45d3-b2d2-2c7296df425f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a60f9a6a-6a58-45d3-b2d2-2c7296df425f/file_downloaded",
+    "bytes": 145593,
+    "sha256": "8b4d49929260d3e8b8896121b0ee67c6ed392570f0229252df7f4684e9f32c23",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-dry-4.csv",
+    "id": "328b552d-ae7b-4ff8-9ad9-228dbf5d12ff",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/328b552d-ae7b-4ff8-9ad9-228dbf5d12ff/file_downloaded",
+    "bytes": 135872,
+    "sha256": "45eabeba8134a9d98a0d804d69de290cb5daa957c31fd6c470beca23dd9660bf",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-dry-5.csv",
+    "id": "f50f7a54-2307-4884-be5f-a74735b9c77a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f50f7a54-2307-4884-be5f-a74735b9c77a/file_downloaded",
+    "bytes": 135420,
+    "sha256": "d0982eb75f1f0623365c32b8aafcecb1426439342a4c3f91e3be3ae9afef5725",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-wet-1.csv",
+    "id": "3e85bf67-16f8-4e41-baa6-c1ac775f5775",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/3e85bf67-16f8-4e41-baa6-c1ac775f5775/file_downloaded",
+    "bytes": 258055,
+    "sha256": "e5ae2e18e450f0d4cee080b9feccc18077fdbc4d78efcea81f715ff8f3e5afe2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-wet-2.csv",
+    "id": "55a6a1cb-4011-4e94-b400-f056bb8068db",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/55a6a1cb-4011-4e94-b400-f056bb8068db/file_downloaded",
+    "bytes": 244969,
+    "sha256": "7380a591ff47a1527d2a8c01b7ba7ca548150d5485e2227f392e625401188e22",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-wet-3.csv",
+    "id": "f6295a94-a9ff-4be8-9136-29f3784f37a6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f6295a94-a9ff-4be8-9136-29f3784f37a6/file_downloaded",
+    "bytes": 244199,
+    "sha256": "74e714cd61645ea904f626651f258d4cb453056ad080854eb84755d26b3da191",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-wet-4.csv",
+    "id": "4b4311b7-3e8f-461b-9225-4a042488fb92",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4b4311b7-3e8f-461b-9225-4a042488fb92/file_downloaded",
+    "bytes": 237903,
+    "sha256": "ee79e0d99ccabfd93ff01e94e3f576f22aa3e4d87d359c4a1c87e8aa1424460b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-20-wet-5.csv",
+    "id": "e3c91c46-db81-4175-8c91-3e1ea79b6416",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e3c91c46-db81-4175-8c91-3e1ea79b6416/file_downloaded",
+    "bytes": 240492,
+    "sha256": "53aa292a1f2f8c4acc082413e8fede35ee316fe487774f97678ac5c75f5c32d1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-dry-1.csv",
+    "id": "ffda8764-3301-4dab-bd36-5655e6599ea9",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ffda8764-3301-4dab-bd36-5655e6599ea9/file_downloaded",
+    "bytes": 128439,
+    "sha256": "27fc33c77d64dd250c183493f0a1d7ebe0942dd923b1416fb84194078648c4f0",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-dry-2.csv",
+    "id": "cc85e4a3-9273-4706-a41c-08f31ea66e2e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/cc85e4a3-9273-4706-a41c-08f31ea66e2e/file_downloaded",
+    "bytes": 122227,
+    "sha256": "46e90e13665ea52c83259d46b4e9902d5bf0948859266414fac110d7b0c73708",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-dry-3.csv",
+    "id": "0090e46c-fa53-4d18-ae57-7bc86f485051",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0090e46c-fa53-4d18-ae57-7bc86f485051/file_downloaded",
+    "bytes": 134373,
+    "sha256": "2c9492b4819d10e29153f3937655584d5fbd5f52fe3345d7c360f67a96bfde1e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-dry-4.csv",
+    "id": "8867e60f-3ed3-4d8a-8d71-a97bc329222e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/8867e60f-3ed3-4d8a-8d71-a97bc329222e/file_downloaded",
+    "bytes": 127669,
+    "sha256": "a0f46601f6e657a304640973aa92fdbd277fbb3478cc2e4bcd3a29fc11f9e779",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-dry-5.csv",
+    "id": "c3578685-c86a-41e7-95e1-978e06186339",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c3578685-c86a-41e7-95e1-978e06186339/file_downloaded",
+    "bytes": 125554,
+    "sha256": "5c0d18ab693d4bf34dd399fe1c5c788027faa18a3031da9e79fadb5f28f2b5ba",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-wet-1.csv",
+    "id": "e1fb23c4-c1c2-45e5-9d0a-cf54ee6428df",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e1fb23c4-c1c2-45e5-9d0a-cf54ee6428df/file_downloaded",
+    "bytes": 204319,
+    "sha256": "bbcba43c810e0b86c8d12ca42a3ffb362fdd3ed236fc6a202e9136cd5997cdb1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-wet-2.csv",
+    "id": "c6586fe9-7d89-444f-97f5-797ca6fe25b1",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c6586fe9-7d89-444f-97f5-797ca6fe25b1/file_downloaded",
+    "bytes": 220436,
+    "sha256": "ca5b2eb3b1bd0e812b9a7ff330cbe83cabf3fa045c1847be51355d6d2d362c9a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-wet-3.csv",
+    "id": "0fefb9b3-6624-4bf5-afc8-10704c76795f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0fefb9b3-6624-4bf5-afc8-10704c76795f/file_downloaded",
+    "bytes": 245897,
+    "sha256": "e398ef9f3dc78eafa027330c275047cc809d084e78d0a182ea7216ab96b47880",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-wet-4.csv",
+    "id": "0a4560f6-b701-4f44-8ef2-42fa22206e28",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0a4560f6-b701-4f44-8ef2-42fa22206e28/file_downloaded",
+    "bytes": 236988,
+    "sha256": "5e743e05f1210c39116b881b579ccda4a7de061b7108873db70bece751483a64",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-40-wet-5.csv",
+    "id": "e2be18ff-6d25-436c-ba04-bf2a8a04f0d6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e2be18ff-6d25-436c-ba04-bf2a8a04f0d6/file_downloaded",
+    "bytes": 292978,
+    "sha256": "7ecb63382238fc8664d5d42b0661633ac4ec989c067789b2c3c3944dd5bccd34",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-dry-1.csv",
+    "id": "1ae61486-139f-4dad-af5a-05a8c69ba557",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/1ae61486-139f-4dad-af5a-05a8c69ba557/file_downloaded",
+    "bytes": 125791,
+    "sha256": "40449e1e0aa81a268eef297022f8191291ace33b7182108be7e1dd3bd846c162",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-dry-2.csv",
+    "id": "01b5d633-3b8b-4e50-a323-d03afb8838ff",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/01b5d633-3b8b-4e50-a323-d03afb8838ff/file_downloaded",
+    "bytes": 111384,
+    "sha256": "d5d840bbaee2ae9c3b074289ea7ce2a507a81b699eb9a5aed94eb1616f0d8536",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-dry-3.csv",
+    "id": "7bba286f-620c-4dec-9d32-60e0a00af25e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/7bba286f-620c-4dec-9d32-60e0a00af25e/file_downloaded",
+    "bytes": 154932,
+    "sha256": "5312a758891d28f034dd878fd151a523de5c274f1e84b551fed9428baf589e87",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-dry-4.csv",
+    "id": "854440b0-26ed-4b44-a82d-78dc2c7d2184",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/854440b0-26ed-4b44-a82d-78dc2c7d2184/file_downloaded",
+    "bytes": 126780,
+    "sha256": "aa2ae15c8657fa33864a0349f0f3123f78d247eac5b3c394d5cd2ad6d47d0264",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-dry-5.csv",
+    "id": "107d146b-1677-42f6-abcb-4cb5f973e98f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/107d146b-1677-42f6-abcb-4cb5f973e98f/file_downloaded",
+    "bytes": 130202,
+    "sha256": "25225952eb276446cacb91cbd358a2cb279948acc2e1e0c7af37374fb5be0963",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-wet-1.csv",
+    "id": "09135a3a-0f38-48ce-9519-96726f6393aa",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/09135a3a-0f38-48ce-9519-96726f6393aa/file_downloaded",
+    "bytes": 227202,
+    "sha256": "2283c814e4c9d5ac3d40121e050781bfc1a6013fe9209599cff32b9f255e6cef",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-wet-2.csv",
+    "id": "983aafea-b2a3-4651-bd9f-48544f523b85",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/983aafea-b2a3-4651-bd9f-48544f523b85/file_downloaded",
+    "bytes": 214297,
+    "sha256": "089d86e50c646bb5f98f8a0769a7373abaa20f805e97ff28ea796b755d475c39",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-wet-3.csv",
+    "id": "4e80c96a-310c-4e86-9044-7d528e9ecaea",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4e80c96a-310c-4e86-9044-7d528e9ecaea/file_downloaded",
+    "bytes": 220547,
+    "sha256": "7bfd110b2333d4bb568f9b0054d6e1cce17441bdf61df31d3284f95fba1c2d05",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-wet-4.csv",
+    "id": "ff00ce13-d5a6-4468-9e1b-90ac7213534e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ff00ce13-d5a6-4468-9e1b-90ac7213534e/file_downloaded",
+    "bytes": 215879,
+    "sha256": "131be1ce715b86b4d804bc7cb525431466bf4a3a6dfa8d520d9dbf6551e74128",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-60-wet-5.csv",
+    "id": "094b75d5-d8b0-4b40-83f1-9d81decc427d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/094b75d5-d8b0-4b40-83f1-9d81decc427d/file_downloaded",
+    "bytes": 241159,
+    "sha256": "ae5db40852a25a5b701b7a97ac333ce4413e37ffa8bab3718eda976cf664b819",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-dry-1.csv",
+    "id": "b933f60e-c4f6-4cda-86c6-8dd5b3b66a1b",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b933f60e-c4f6-4cda-86c6-8dd5b3b66a1b/file_downloaded",
+    "bytes": 126838,
+    "sha256": "d8ed50c92d49a22c488eb10cbdbb4cf58de43e999b52e984adc4aefcab7fb0fe",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-dry-2.csv",
+    "id": "f90023a4-0ceb-4d01-b2c1-628329ce4b81",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f90023a4-0ceb-4d01-b2c1-628329ce4b81/file_downloaded",
+    "bytes": 121280,
+    "sha256": "409ec4e39fa9584c15e6ce69e188185cb1e3268be1aea0dfdd0185e74ce72e51",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-dry-3.csv",
+    "id": "5ed445f3-df27-4c40-9e95-1e68c8829b2a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5ed445f3-df27-4c40-9e95-1e68c8829b2a/file_downloaded",
+    "bytes": 130341,
+    "sha256": "ae9306b1101382efc1b8c1bbaea11e8d8cf8de8137bd462a4c7f98272254cac5",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-dry-4.csv",
+    "id": "ee44c439-5e06-4666-993d-c79b7e155a51",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ee44c439-5e06-4666-993d-c79b7e155a51/file_downloaded",
+    "bytes": 129240,
+    "sha256": "0367964265a152ad30aab12b453413153d8a55d1f0c95708169e9efcc88928ce",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-dry-5.csv",
+    "id": "b2e4b05e-446f-4637-8ecf-47d68704051d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b2e4b05e-446f-4637-8ecf-47d68704051d/file_downloaded",
+    "bytes": 131945,
+    "sha256": "65f95efa612b90fac67349cc2da2bad6fd744e9f28cf2558a242ff1a22a3e251",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-wet-1.csv",
+    "id": "c468097d-7151-40ef-8255-c58b355ec408",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c468097d-7151-40ef-8255-c58b355ec408/file_downloaded",
+    "bytes": 127951,
+    "sha256": "0d04ecc42dd6de982ec21e073b5dfe68be8cdd3473d6a7b8033a60a5038d10cb",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-wet-2.csv",
+    "id": "4abc0119-684b-4278-99d8-2ff4076b2c01",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4abc0119-684b-4278-99d8-2ff4076b2c01/file_downloaded",
+    "bytes": 136515,
+    "sha256": "4463a87ca27b4d4d211e16349154c23f8633bc142049c1e2c7ecd0fd9c17663a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-wet-3.csv",
+    "id": "27afdde3-4588-4f50-a062-d8a59474baa5",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/27afdde3-4588-4f50-a062-d8a59474baa5/file_downloaded",
+    "bytes": 128735,
+    "sha256": "7a4b0d64022148b8a46575d1098c4f5fe17b7108a315ea28eb2180ca8d173112",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-wet-4.csv",
+    "id": "84886954-e612-40ab-b895-2ba5d994bf13",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/84886954-e612-40ab-b895-2ba5d994bf13/file_downloaded",
+    "bytes": 132697,
+    "sha256": "5a6df7a620cb50e1568841985bcc9ab98e93c936cead46cb1058ba3d5af2cbcc",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/L-80-wet-5.csv",
+    "id": "5ccfd449-9654-4dab-8b84-62c64d5b8f50",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5ccfd449-9654-4dab-8b84-62c64d5b8f50/file_downloaded",
+    "bytes": 129811,
+    "sha256": "f25489105677a17c90827d830d97d14fe77a0916e7c6e19c37e08a4b48a3306f",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-dry-1.csv",
+    "id": "c31f3484-1a5a-4fbe-8721-42cd6229ec88",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c31f3484-1a5a-4fbe-8721-42cd6229ec88/file_downloaded",
+    "bytes": 1160652,
+    "sha256": "5caa8deec0e47c4a67809c1036a826a5219069c22b80852e9050e47e9e1b3009",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-dry-2.csv",
+    "id": "5fc2bbd4-fad4-4089-a9ef-c399f299726a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5fc2bbd4-fad4-4089-a9ef-c399f299726a/file_downloaded",
+    "bytes": 1081399,
+    "sha256": "ce2cc57c35e72b493ff503747b0b5821ad7ac624460f2cb08a41e515e4aeec31",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-dry-3.csv",
+    "id": "abd0a180-3ceb-485c-b632-480413a62f5e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/abd0a180-3ceb-485c-b632-480413a62f5e/file_downloaded",
+    "bytes": 335519,
+    "sha256": "60f51294593806eb1a37b7b434b7b2a487f66ac38f5431344f386bb9ddf643c4",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-dry-4.csv",
+    "id": "4de32ed7-76a6-4900-b093-fa3e0c65d89e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4de32ed7-76a6-4900-b093-fa3e0c65d89e/file_downloaded",
+    "bytes": 285500,
+    "sha256": "9a3ec18afbae47dc3d3bf6fd4827dc510df05cd82da8cf99e9c95b0954b93e27",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-dry-5.csv",
+    "id": "16b57e53-f47c-4075-9687-df2470b698bc",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/16b57e53-f47c-4075-9687-df2470b698bc/file_downloaded",
+    "bytes": 381062,
+    "sha256": "c3794c3d4269128f16425ef1f5f4e8fb922acf11875df775c4137bd1f36a0b9b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-wet-1.csv",
+    "id": "99fa54d1-c5a5-42fd-b34b-39525628a3e8",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/99fa54d1-c5a5-42fd-b34b-39525628a3e8/file_downloaded",
+    "bytes": 201699,
+    "sha256": "0e089fbb162df412648b7753b6d5f1c64bce1c2d6292f26e77669a2fb2319ad8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-wet-2.csv",
+    "id": "c89dab86-261a-482b-9ff5-593a1831a996",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c89dab86-261a-482b-9ff5-593a1831a996/file_downloaded",
+    "bytes": 208496,
+    "sha256": "cd3682abe36e5c170b2e81273d088d0cd97a1dbea0b3503f04d50677790603da",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-wet-3.csv",
+    "id": "84a8a639-0817-4c10-afb7-af685048adb2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/84a8a639-0817-4c10-afb7-af685048adb2/file_downloaded",
+    "bytes": 209372,
+    "sha256": "c5f7f3803446b6c9b4c3091c191124d2b3f2ba42255b957245309b40d32bc1cc",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-wet-4.csv",
+    "id": "948f6841-8d16-4c74-967b-d5b8ee5861bc",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/948f6841-8d16-4c74-967b-d5b8ee5861bc/file_downloaded",
+    "bytes": 259177,
+    "sha256": "140d209b20ae901850a6798409335f47c9293b18d7321a5123c3c7e1f708bafa",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-100-wet-5.csv",
+    "id": "5767c470-ace6-43d5-b626-57fde255127d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5767c470-ace6-43d5-b626-57fde255127d/file_downloaded",
+    "bytes": 266032,
+    "sha256": "63ea2b53e45dd0722342326986e87d7bea37eb0a958dc965bee19346528b87e5",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-dry-1.csv",
+    "id": "4832ea98-4291-4908-af24-bd89ef55aa4a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4832ea98-4291-4908-af24-bd89ef55aa4a/file_downloaded",
+    "bytes": 44244,
+    "sha256": "820df83444b28af6449410349f463acee9a1eacb4dc9097b9f4f2ea37a588b0b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-dry-2.csv",
+    "id": "e38125e7-0f73-495a-9778-4f5ea42dc9e7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e38125e7-0f73-495a-9778-4f5ea42dc9e7/file_downloaded",
+    "bytes": 35453,
+    "sha256": "ad1520017ba2615cfa02bb3c0828d48ea03196545c7f8eaf6fcebec7c4c15d39",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-dry-3.csv",
+    "id": "b229af85-e76c-4ca5-9da2-04405b06b4b7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b229af85-e76c-4ca5-9da2-04405b06b4b7/file_downloaded",
+    "bytes": 45049,
+    "sha256": "3a5c6e6f09085e0d65913c80cfe84d8fc12604abc760bc1a56fdae442b1365a9",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-dry-4.csv",
+    "id": "558e63c5-ce35-4234-afa7-7db528167e0b",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/558e63c5-ce35-4234-afa7-7db528167e0b/file_downloaded",
+    "bytes": 44331,
+    "sha256": "ad5b12a770d06ebe5db178fff5c391c3df6af38363a620f1fe787e2010f9e3f8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-dry-5.csv",
+    "id": "e1d26182-7d78-4af5-9c69-1abe2ce51509",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e1d26182-7d78-4af5-9c69-1abe2ce51509/file_downloaded",
+    "bytes": 37077,
+    "sha256": "adaa9b8dc474598721da0c1a29f8d8469a36fbc3b4f9d11052495dd40751ccdf",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-wet-1.csv",
+    "id": "739ad174-43fd-47e1-aa1a-778ef3d18888",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/739ad174-43fd-47e1-aa1a-778ef3d18888/file_downloaded",
+    "bytes": 104546,
+    "sha256": "05e55830cc134032a4bb14bc5103905640eb386c080efd05433459f49fa0782e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-wet-2.csv",
+    "id": "cd6e6df4-7cf7-4a34-9f97-5d798efff0d2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/cd6e6df4-7cf7-4a34-9f97-5d798efff0d2/file_downloaded",
+    "bytes": 137321,
+    "sha256": "5ae728eed24459ddbb9b82bbec4ff5047db4cf7334dd1948605f94e3fa2b3d17",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-wet-3.csv",
+    "id": "685b5159-6fb4-4dcc-b8a3-ceb1d5d9f673",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/685b5159-6fb4-4dcc-b8a3-ceb1d5d9f673/file_downloaded",
+    "bytes": 241896,
+    "sha256": "a90e7637d79c1ae1893345a99881c9bef2a2a2870ace939129d213ea27e0703f",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-wet-4.csv",
+    "id": "b7c82492-39f1-4c09-a209-9fffb879b2d7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b7c82492-39f1-4c09-a209-9fffb879b2d7/file_downloaded",
+    "bytes": 245994,
+    "sha256": "f797ffcffbd1b3b952adefb87d1eeee948db6c028527b6fe6e5360ffdfd709b8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-20-wet-5.csv",
+    "id": "e12cf796-16c9-44c4-972a-2c9ec12c40b8",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e12cf796-16c9-44c4-972a-2c9ec12c40b8/file_downloaded",
+    "bytes": 253763,
+    "sha256": "f989b48a3749874ca3eaf64eb5d1c1d3ea03187855901603517759f5ff046c4a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-dry-1.csv",
+    "id": "9569079e-8399-4198-b64c-aa5fa30a9408",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/9569079e-8399-4198-b64c-aa5fa30a9408/file_downloaded",
+    "bytes": 90029,
+    "sha256": "f9895817985ebd3887d98a91e0fcbd382ca0f3c1296482e8816f22fd5c721e4a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-dry-2.csv",
+    "id": "1a243fc3-1a30-488b-8555-b1e3a6d231d0",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/1a243fc3-1a30-488b-8555-b1e3a6d231d0/file_downloaded",
+    "bytes": 138195,
+    "sha256": "0fd130e67735e3f4f8826722eeaf31ee5c700734593f5bc022188fde78f10938",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-dry-3.csv",
+    "id": "692b1884-003e-4734-834d-7395a781aa4e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/692b1884-003e-4734-834d-7395a781aa4e/file_downloaded",
+    "bytes": 73287,
+    "sha256": "181fd720ea2058063b0da6f44890c1df7d6bbb2027cb0dd274a62263d89509fd",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-dry-4.csv",
+    "id": "28e936e4-bec3-4095-ab71-54b984022306",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/28e936e4-bec3-4095-ab71-54b984022306/file_downloaded",
+    "bytes": 105937,
+    "sha256": "02dee4ed0aefb571458dfdc99a29ccc1b34e351ba10cca6cc5a502760ef499a6",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-dry-5.csv",
+    "id": "a2a53323-c9bf-4d7e-91ef-3b1925d4dd7e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a2a53323-c9bf-4d7e-91ef-3b1925d4dd7e/file_downloaded",
+    "bytes": 98396,
+    "sha256": "f081db8ff50682a7e46e910ca9c16a5f47d3c7d8f8181b54e38e076684186889",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-wet-1.csv",
+    "id": "70795442-4d30-4de3-bb27-5e22943becec",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/70795442-4d30-4de3-bb27-5e22943becec/file_downloaded",
+    "bytes": 944162,
+    "sha256": "edfe2e107dfe7697d3c5295e43a876f95f7798997aa15446b6177261311c6861",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-wet-2.csv",
+    "id": "74339d81-4314-41cc-a8ea-2b7486267f9e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/74339d81-4314-41cc-a8ea-2b7486267f9e/file_downloaded",
+    "bytes": 780270,
+    "sha256": "20732b92f9694227815ad0a6736eefc289820226ab86cae35856879cc0a4034d",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-wet-3.csv",
+    "id": "96bf74dd-d197-4127-b8c0-31b84764c6d0",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/96bf74dd-d197-4127-b8c0-31b84764c6d0/file_downloaded",
+    "bytes": 766476,
+    "sha256": "0907d6b5369e17b4c524bd90a0959ed18e9a3bb5468a704ef43ddbe12835658d",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-wet-4.csv",
+    "id": "7af82c40-b918-4e4b-bd00-9cf506b1ee8a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/7af82c40-b918-4e4b-bd00-9cf506b1ee8a/file_downloaded",
+    "bytes": 1097543,
+    "sha256": "a26c544786904ead9b0429859013612e723d475adad88b99177c03b34a755286",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-40-wet-5.csv",
+    "id": "bcd3f588-0590-4246-86e7-90b5c54799d7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/bcd3f588-0590-4246-86e7-90b5c54799d7/file_downloaded",
+    "bytes": 1035130,
+    "sha256": "5ae3e590fa31be525b6029b8d4fee612a265cddd1caccd48dada1816fd58ae85",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-dry-1.csv",
+    "id": "08e98aab-72fe-4457-80bf-8dac076b6723",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/08e98aab-72fe-4457-80bf-8dac076b6723/file_downloaded",
+    "bytes": 1651378,
+    "sha256": "610488b5894bab93dea899c735f33c19203ca4edcabc9e11188cfcf94bff789a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-dry-2.csv",
+    "id": "d3f80900-8c59-4a21-9015-df3825223a29",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d3f80900-8c59-4a21-9015-df3825223a29/file_downloaded",
+    "bytes": 1652889,
+    "sha256": "ef3a4e8dcf085d6dacd880a41805b5c66eb64a58e94044ad7855a17bfc6dd4c4",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-dry-3.csv",
+    "id": "d9fc9406-a2e5-4a04-951d-b643b301c64e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d9fc9406-a2e5-4a04-951d-b643b301c64e/file_downloaded",
+    "bytes": 1473556,
+    "sha256": "f3f861b70a40c2630644c7230ee2a01bf0c3c2e419e9081e7135ba9646c94b0b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-dry-4.csv",
+    "id": "6feda148-6a28-418f-a04c-f583ec6165dc",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/6feda148-6a28-418f-a04c-f583ec6165dc/file_downloaded",
+    "bytes": 1458941,
+    "sha256": "f03e27b552ffcda2967ba2fd966914c740b61552e87990416a37e375c5c5a77c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-dry-5.csv",
+    "id": "17ee893f-2925-415d-ad7c-f29ef2f0e91a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/17ee893f-2925-415d-ad7c-f29ef2f0e91a/file_downloaded",
+    "bytes": 1655987,
+    "sha256": "0f0e207c095e2eafb9e2649188c294408e5f88aee2e2fd74cd9a4d4e9fb030f9",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-wet-1.csv",
+    "id": "fd444498-3681-4d8d-b566-e93d934faf72",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/fd444498-3681-4d8d-b566-e93d934faf72/file_downloaded",
+    "bytes": 959008,
+    "sha256": "c82b006c443540aad547851dc3274ef71fa37811ecaef053f82f93765b1c3b89",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-wet-2.csv",
+    "id": "aadfd230-5c4a-45ef-984d-314643a40380",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/aadfd230-5c4a-45ef-984d-314643a40380/file_downloaded",
+    "bytes": 1447755,
+    "sha256": "0517788ae70e6caf771d13a5eab953e84420baeea8eda8e8eb1b14e434d0e1e8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-wet-3.csv",
+    "id": "59818712-3010-4596-9b77-6579d5806517",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/59818712-3010-4596-9b77-6579d5806517/file_downloaded",
+    "bytes": 1252890,
+    "sha256": "471c94e6a320246642699528e606a0fa4c64c04c7d997dd630a9cbb9b5f8e6d2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-wet-4.csv",
+    "id": "a9c76a16-5733-4574-b563-62d8337eed8f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a9c76a16-5733-4574-b563-62d8337eed8f/file_downloaded",
+    "bytes": 1459734,
+    "sha256": "d02614dcc96dca24f1cc1c8177d8aefccc7ba3cb27644a3eb39df309682a841c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-60-wet-5.csv",
+    "id": "09675c8a-b790-4eba-95e3-1866820e5a7c",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/09675c8a-b790-4eba-95e3-1866820e5a7c/file_downloaded",
+    "bytes": 1539124,
+    "sha256": "8393615d5aeb3f3b8b5d20b529916f903ae64842e44695f2c911bf47cec44b50",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-dry-1.csv",
+    "id": "19776634-83bb-4ec2-8818-ea2827c59bd0",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/19776634-83bb-4ec2-8818-ea2827c59bd0/file_downloaded",
+    "bytes": 1331741,
+    "sha256": "cb0c0b418c2fa123f11e1c6b0fcaf722d58bbc3a4a086bb57113f1694687eb91",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-dry-2.csv",
+    "id": "ed30d21e-d8af-4326-9d99-b2791a4f5016",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ed30d21e-d8af-4326-9d99-b2791a4f5016/file_downloaded",
+    "bytes": 1657252,
+    "sha256": "d7ee43d95a046ea9ba7a38b986c051ef772b79091efc986c4da6ae48a34769cb",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-dry-3.csv",
+    "id": "215394e0-de2e-4a94-b2c5-871edc4d2b67",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/215394e0-de2e-4a94-b2c5-871edc4d2b67/file_downloaded",
+    "bytes": 1507809,
+    "sha256": "f6c96edaf294c6542e4b1acea192ffc1d3417536dc4bc9ff7a96d800e64762b0",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-dry-4.csv",
+    "id": "4bb85dde-3e19-4a27-bbf2-fdae929d05b6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4bb85dde-3e19-4a27-bbf2-fdae929d05b6/file_downloaded",
+    "bytes": 1073222,
+    "sha256": "9be6e74e74e7fb4adb9da49e152a163d918f2bfbb6ae7edd3a55855bc104abec",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-dry-5.csv",
+    "id": "3fcd282d-e376-4d56-8a46-c3d7ccb25848",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/3fcd282d-e376-4d56-8a46-c3d7ccb25848/file_downloaded",
+    "bytes": 1035719,
+    "sha256": "cd6917a1d68db18c8995543ed922b4b4ea14516fc0de8b9e0cd685716eaefaec",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-wet-1.csv",
+    "id": "b677e6b0-cbc8-4262-856e-36f509641b8e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b677e6b0-cbc8-4262-856e-36f509641b8e/file_downloaded",
+    "bytes": 327033,
+    "sha256": "76a01b575e232043f4a780f6b1f5dac21ae5801b611d8fa4674fc717804a5647",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-wet-2.csv",
+    "id": "4485f45b-3fdc-4ffd-b572-2334f2443270",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4485f45b-3fdc-4ffd-b572-2334f2443270/file_downloaded",
+    "bytes": 950110,
+    "sha256": "2e667cb78be78018d363fc6957e2bb3d46b506f45e847b3fe0b9bb4305cafc4c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-wet-3.csv",
+    "id": "65e12ad1-9e4e-4d78-ae49-18e9bf639109",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/65e12ad1-9e4e-4d78-ae49-18e9bf639109/file_downloaded",
+    "bytes": 1329256,
+    "sha256": "8a87948bfab672c36be3089b4a444b9b99cea91619dcf789005b8a1d93db1913",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-wet-4.csv",
+    "id": "5995008e-01c7-421e-898a-80a97238910f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5995008e-01c7-421e-898a-80a97238910f/file_downloaded",
+    "bytes": 571553,
+    "sha256": "66d8b2ae6ed5ae68b58b78a6692284cc764f129129614ccf08d0aea121773586",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/force-displacement/W-80-wet-5.csv",
+    "id": "d8e51c74-eb91-4a8b-aa89-54f0ba8f2514",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d8e51c74-eb91-4a8b-aa89-54f0ba8f2514/file_downloaded",
+    "bytes": 304213,
+    "sha256": "52500b7555aa0d582436295198729544df6cbf60cd6a4db47aa5b28fe2bdae28",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-dry-1.csv",
+    "id": "0f5d8f7d-a2b0-4a3c-a833-0dab29cd1776",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0f5d8f7d-a2b0-4a3c-a833-0dab29cd1776/file_downloaded",
+    "bytes": 164045,
+    "sha256": "cec050ad7a877e7f07a30cfb085dd563a8f75d471f5eaef699b9b70c1158f938",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-dry-2.csv",
+    "id": "c2148eab-48ee-4460-ba43-e0ab2eb93129",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c2148eab-48ee-4460-ba43-e0ab2eb93129/file_downloaded",
+    "bytes": 164582,
+    "sha256": "80c553073c94cf46ca08cb299f5bf188bcfa0f5ceacf0ea52d47f58360d03e5e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-dry-3.csv",
+    "id": "87cc0df3-1d84-4d16-88bb-6c62505c13e8",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/87cc0df3-1d84-4d16-88bb-6c62505c13e8/file_downloaded",
+    "bytes": 171994,
+    "sha256": "d663f0c47657f171984bd229290148473852671d1446719487271b9242bc6cbd",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-dry-4.csv",
+    "id": "5307adf3-b5e9-4c92-ae25-a869e83a74ab",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5307adf3-b5e9-4c92-ae25-a869e83a74ab/file_downloaded",
+    "bytes": 167040,
+    "sha256": "bd341d36f0c598609e227e804c48a178617f536a753c267e78958d19464fb640",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-dry-5.csv",
+    "id": "3c768e77-ba0c-46f3-8d42-a492c4be3c1b",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/3c768e77-ba0c-46f3-8d42-a492c4be3c1b/file_downloaded",
+    "bytes": 165472,
+    "sha256": "49d76dcd1438c5aa9bd85a61e3819cca296e8a57dd4dedd3ad3a03ecd71a0e5b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-wet-1.csv",
+    "id": "8b51a0f8-c919-4209-bfe6-54d5b761cb80",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/8b51a0f8-c919-4209-bfe6-54d5b761cb80/file_downloaded",
+    "bytes": 176381,
+    "sha256": "a0ddb4a17a51ee557f85acd17830ea28c5fcb075dc1412378bc15754b95132f9",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-wet-2.csv",
+    "id": "32a92d37-32d2-4f4c-9861-31e977f62181",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/32a92d37-32d2-4f4c-9861-31e977f62181/file_downloaded",
+    "bytes": 172827,
+    "sha256": "8272a55e6e7a03f8cd2e37d76b41ef9e636a70409bda02d6d8b6c9a8892de120",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-wet-3.csv",
+    "id": "84af05ee-2dd7-4a47-bc90-fe0ed12a76dd",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/84af05ee-2dd7-4a47-bc90-fe0ed12a76dd/file_downloaded",
+    "bytes": 587142,
+    "sha256": "2272a76e4dc42c4edeb3636286e1125e8809d939bdefa9d821ca73b589f1a5ea",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-wet-4.csv",
+    "id": "71727105-fd20-472b-878a-6c1ca63abce7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/71727105-fd20-472b-878a-6c1ca63abce7/file_downloaded",
+    "bytes": 184878,
+    "sha256": "60f50b2c8c714fdb7cc4e76a0f7ddf941b9551695d15f20bf81982ea36971fea",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-100-wet-5.csv",
+    "id": "f5006dbb-3041-4c62-ab4d-1a91bf544054",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f5006dbb-3041-4c62-ab4d-1a91bf544054/file_downloaded",
+    "bytes": 236185,
+    "sha256": "d700e4f7ddb37a3af0492b71d2b1e19598454bfef2fa609a42b88511909df068",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-dry-1.csv",
+    "id": "dd82f75f-3e83-4700-bb71-9bb09b3dbf66",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/dd82f75f-3e83-4700-bb71-9bb09b3dbf66/file_downloaded",
+    "bytes": 172463,
+    "sha256": "088712bff4ac03d99315d9ef0a9693f5510ec633072561ea47d866a9a81e2b9a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-dry-2.csv",
+    "id": "47edf16b-3c9f-49b8-a44f-07c1ac243a7a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/47edf16b-3c9f-49b8-a44f-07c1ac243a7a/file_downloaded",
+    "bytes": 168494,
+    "sha256": "d5470124c6fc28fe42d5d7c66d9b2e638ee4d020d2290e0d4d9d9dc4421395cb",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-dry-3.csv",
+    "id": "bea945d7-c4a5-442e-b237-f6e6996f7196",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/bea945d7-c4a5-442e-b237-f6e6996f7196/file_downloaded",
+    "bytes": 181141,
+    "sha256": "02f672f86b6685bd64e8a8de42c2144828e69cf75914de0f89882da22b9acff8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-dry-4.csv",
+    "id": "80778d2e-d8d7-499a-bb81-52411193a905",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/80778d2e-d8d7-499a-bb81-52411193a905/file_downloaded",
+    "bytes": 168297,
+    "sha256": "d809c071e4cb123f226fada9304438274d7b260d2eb09465d0c9d4047eec81ac",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-dry-5.csv",
+    "id": "d33a0ce3-258f-4f46-a7c7-4134d37ef000",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d33a0ce3-258f-4f46-a7c7-4134d37ef000/file_downloaded",
+    "bytes": 167776,
+    "sha256": "7161c2aa12bf10c6049b58fadf3ed733bdbd33e3f6ce041f447e7cd3a20d88fd",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-wet-1.csv",
+    "id": "a03e6b72-f2fd-4677-a0ab-c67859724ba4",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a03e6b72-f2fd-4677-a0ab-c67859724ba4/file_downloaded",
+    "bytes": 342828,
+    "sha256": "728d496aab3343dacabd2fd8dabf29860ddbb5738a86d7eec87356978c0add57",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-wet-2.csv",
+    "id": "fa5f973d-be9f-47f8-84a7-dbee00cece45",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/fa5f973d-be9f-47f8-84a7-dbee00cece45/file_downloaded",
+    "bytes": 325634,
+    "sha256": "6f2ab7d85c5020c5f3a735c5ec5e1a05598b5452c3e14b1e528cd9349dfa7887",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-wet-3.csv",
+    "id": "6e67effd-cdc2-4212-98da-8ef60735c026",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/6e67effd-cdc2-4212-98da-8ef60735c026/file_downloaded",
+    "bytes": 324284,
+    "sha256": "c52d72a4499a4e3fd5fdb2ee07b26d214f677aac37a51d5226de2b91eb250403",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-wet-4.csv",
+    "id": "90fbfe73-4291-4cef-b9de-7825a209d436",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/90fbfe73-4291-4cef-b9de-7825a209d436/file_downloaded",
+    "bytes": 315813,
+    "sha256": "a2c4ebb58ca651c167ddf4ac4af1b147ee2068a003f8a915797cad28dfa56a29",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-20-wet-5.csv",
+    "id": "54cf7ccb-bf29-4fab-a8ea-d5281c2b2391",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/54cf7ccb-bf29-4fab-a8ea-d5281c2b2391/file_downloaded",
+    "bytes": 318972,
+    "sha256": "903d597eb5d789ec2ca2d883ec12862928cceefa28330b86dcac7e2c3d05d67a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-dry-1.csv",
+    "id": "07c17a59-9d76-437b-9fd2-f0357de8b15e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/07c17a59-9d76-437b-9fd2-f0357de8b15e/file_downloaded",
+    "bytes": 167892,
+    "sha256": "23fafa3319a11a22273dc508fdee8cee9ba90ad2323e00caad6f01063faf1eb1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-dry-2.csv",
+    "id": "43396c1a-34a3-4684-b460-92a7e6e9b6bf",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/43396c1a-34a3-4684-b460-92a7e6e9b6bf/file_downloaded",
+    "bytes": 159050,
+    "sha256": "4d6d8cf364900f6bf74936f9c41b1a3faa33544db5b311ccce0967ec12cb50a3",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-dry-3.csv",
+    "id": "0167ffa7-a967-4438-964c-4c8c2b74ce92",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0167ffa7-a967-4438-964c-4c8c2b74ce92/file_downloaded",
+    "bytes": 175820,
+    "sha256": "8fdcccccd1d0c8c1bf1a7cc125a14ea9a0f4d0827ee74279fbb3ed6ee05f4efe",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-dry-4.csv",
+    "id": "9b3f2ab4-501c-46aa-8e0d-5b2460e0bcba",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/9b3f2ab4-501c-46aa-8e0d-5b2460e0bcba/file_downloaded",
+    "bytes": 166774,
+    "sha256": "dc208227fb8404501d37cb09cb8853504fc03402d3c16452dfebe86ae24aa3c2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-dry-5.csv",
+    "id": "45f0a1e5-ffec-432b-809f-dbf8ece3c237",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/45f0a1e5-ffec-432b-809f-dbf8ece3c237/file_downloaded",
+    "bytes": 163594,
+    "sha256": "babcd2e28d5346fdaec2073e74c0541ed84745f6043cc7567eb3edda3dea2e21",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-wet-1.csv",
+    "id": "5da9087f-7fff-4fd3-9802-1bb5165b793d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5da9087f-7fff-4fd3-9802-1bb5165b793d/file_downloaded",
+    "bytes": 270288,
+    "sha256": "f57a298ee07ba344c11e5f3f90cf568e54740c08eb17f9b51d9e15e320da3f1e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-wet-2.csv",
+    "id": "edc46001-8cfb-4055-a7bf-a4a5554a80d5",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/edc46001-8cfb-4055-a7bf-a4a5554a80d5/file_downloaded",
+    "bytes": 291927,
+    "sha256": "adde637d327de066a40e1a66ef7a4ed2d35fd72de3c39929332f140db89aac50",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-wet-3.csv",
+    "id": "e108ce35-c2c9-4676-8678-009ca0dd6df6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/e108ce35-c2c9-4676-8678-009ca0dd6df6/file_downloaded",
+    "bytes": 327182,
+    "sha256": "7d19ccc23b3f34d19d24f0b441151627e797ccf226e28be2a29efc4fb93745bb",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-wet-4.csv",
+    "id": "c800d3c2-e39f-4a70-8ba8-ae9a75b9df6d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c800d3c2-e39f-4a70-8ba8-ae9a75b9df6d/file_downloaded",
+    "bytes": 315179,
+    "sha256": "250fb05d09c03e9f8bbe1526a8227952334632c008bf7fb2d1adf0ac9247da86",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-40-wet-5.csv",
+    "id": "ec04baa4-0513-4443-b56d-c5ee6379cdbe",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ec04baa4-0513-4443-b56d-c5ee6379cdbe/file_downloaded",
+    "bytes": 389973,
+    "sha256": "147ccca3e2e5f06995707896fe61da669b3de8bde01d235dd8780626571bb3a5",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-dry-1.csv",
+    "id": "3b7d1707-3eb8-4775-8e75-9453d25c843c",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/3b7d1707-3eb8-4775-8e75-9453d25c843c/file_downloaded",
+    "bytes": 164243,
+    "sha256": "06df41d3248469743135142e68ff22d3b1796b4c9857435115f57efebaa9189c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-dry-2.csv",
+    "id": "1928e726-1148-4f90-ba0c-7d2fc237b2c6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/1928e726-1148-4f90-ba0c-7d2fc237b2c6/file_downloaded",
+    "bytes": 144645,
+    "sha256": "8a8176abb9041d661901acfe6404ed8d49c965c635af14d06d970f7396a42384",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-dry-3.csv",
+    "id": "441dc8ad-880e-428b-ba9b-7f32ca09e67c",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/441dc8ad-880e-428b-ba9b-7f32ca09e67c/file_downloaded",
+    "bytes": 203729,
+    "sha256": "5e9dab6caf2d3d242f1c847ceda1191405b648c4d359f2ca942599038045e92b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-dry-4.csv",
+    "id": "982c72e7-7436-4903-bdbc-7952b0bcf4c2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/982c72e7-7436-4903-bdbc-7952b0bcf4c2/file_downloaded",
+    "bytes": 165174,
+    "sha256": "1415ede8294c222b402e87f7bc2afe70476a7bb51bdc7dd51abdff5dbb0fc53b",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-dry-5.csv",
+    "id": "a6ae6f99-b4a5-4e25-924b-e352fdc017bc",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a6ae6f99-b4a5-4e25-924b-e352fdc017bc/file_downloaded",
+    "bytes": 169995,
+    "sha256": "448b9ead84d59d511260c90b26862ddcb47da5e6c4afda3b4500bc28b0246126",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-wet-1.csv",
+    "id": "dd3f3a70-e8ac-4194-bb00-48b2d7707524",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/dd3f3a70-e8ac-4194-bb00-48b2d7707524/file_downloaded",
+    "bytes": 301124,
+    "sha256": "c5f3a252fa4971b584718cd89e86682194b8281c25e4965a5db4fd44971d243e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-wet-2.csv",
+    "id": "537ba9c7-f2b1-4356-9eb8-ae87bf938b45",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/537ba9c7-f2b1-4356-9eb8-ae87bf938b45/file_downloaded",
+    "bytes": 284579,
+    "sha256": "11c7a0e6e62bc3ab009fd8d1749013bcc2aa6b8295d945113693f91ae20ac21a",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-wet-3.csv",
+    "id": "202d624a-496a-45ac-a0ec-f182f71f9731",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/202d624a-496a-45ac-a0ec-f182f71f9731/file_downloaded",
+    "bytes": 292086,
+    "sha256": "0ac9c63104b751404590819829ca225b2028adf800919fff326929a4b9c36693",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-wet-4.csv",
+    "id": "8db20ca9-1bf7-45e4-bda3-da371b7d78bd",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/8db20ca9-1bf7-45e4-bda3-da371b7d78bd/file_downloaded",
+    "bytes": 285900,
+    "sha256": "6ff554f7a01368e3d5fcd0b60cfe669308f3905d7abbf56da65b78a54522aacb",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-60-wet-5.csv",
+    "id": "117fa486-563e-409b-9938-44d054f69ff5",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/117fa486-563e-409b-9938-44d054f69ff5/file_downloaded",
+    "bytes": 319848,
+    "sha256": "116934ad26f1d41075a21fb51c367444c1e9e6036c76af48b3ca51a6c53bffbc",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-dry-1.csv",
+    "id": "4ad33508-e4d2-4984-8596-94ef5b2dabb0",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4ad33508-e4d2-4984-8596-94ef5b2dabb0/file_downloaded",
+    "bytes": 165439,
+    "sha256": "c0f244ac8ad4b5753232eb7d4c88cda5b1ad0aa6bbf14ec8e656474b3243bbeb",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-dry-2.csv",
+    "id": "98012602-8787-461e-a5b8-75ca3bd9cea0",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/98012602-8787-461e-a5b8-75ca3bd9cea0/file_downloaded",
+    "bytes": 157896,
+    "sha256": "ca4945bf5d412fb62eaecdedb5db17ae85c1aec7b5f968d1a41117335457ad49",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-dry-3.csv",
+    "id": "b1da5f0b-d60d-4d8f-a3df-82a3cce60b6f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b1da5f0b-d60d-4d8f-a3df-82a3cce60b6f/file_downloaded",
+    "bytes": 170712,
+    "sha256": "54e5f749b60a7b6d3bd6f487a3999e02e889d301538505654eceae3c9ee6e25d",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-dry-4.csv",
+    "id": "7a154e90-2769-4bfe-8fea-3ff8bcc00ccf",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/7a154e90-2769-4bfe-8fea-3ff8bcc00ccf/file_downloaded",
+    "bytes": 168626,
+    "sha256": "ef66ceb9054132ac4d7a04922f91f03d145e4bd71d02e577729ae46dd17870e5",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-dry-5.csv",
+    "id": "9dd89797-e169-4c60-8340-2905a6f53ded",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/9dd89797-e169-4c60-8340-2905a6f53ded/file_downloaded",
+    "bytes": 172156,
+    "sha256": "4e579bc2f520e63728a60e8282700cd7ee202b6ccf51e670923cd598027a801d",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-wet-1.csv",
+    "id": "c5097464-421c-487c-b61d-49ce7f3237e6",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c5097464-421c-487c-b61d-49ce7f3237e6/file_downloaded",
+    "bytes": 166632,
+    "sha256": "44f6294200ac43581b9467b11c677a8030e762ca9c6699e4d86e72008e9e98ff",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-wet-2.csv",
+    "id": "aeae6a82-3e0b-455c-b6a6-95c9a7dd08c2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/aeae6a82-3e0b-455c-b6a6-95c9a7dd08c2/file_downloaded",
+    "bytes": 178453,
+    "sha256": "00709b5e7be28cc72d71dcaa7464554b19ead2ba07167155cce0d42e1c8cc0d4",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-wet-3.csv",
+    "id": "57eb7f99-700c-426a-abfb-d1ad27da1376",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/57eb7f99-700c-426a-abfb-d1ad27da1376/file_downloaded",
+    "bytes": 167860,
+    "sha256": "684a90e45ed90023b52ae92e3e696e308326cea733e36dc954b1e96d2062e5bf",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-wet-4.csv",
+    "id": "c52284b0-902f-41f4-81a7-4b445940e0c9",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c52284b0-902f-41f4-81a7-4b445940e0c9/file_downloaded",
+    "bytes": 173259,
+    "sha256": "fd9c8dd70646f25c64d6b41ad065a01948ed2fc667de030b14b224eabe94d6c5",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/L-80-wet-5.csv",
+    "id": "96bcc3b4-c90e-4025-899c-a9752ef34bed",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/96bcc3b4-c90e-4025-899c-a9752ef34bed/file_downloaded",
+    "bytes": 169240,
+    "sha256": "2d567695beff7cf555fba138faa6bbc50445941d5e53b35b025fc66d144c8fc1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-dry-1.csv",
+    "id": "d3eaeea7-4030-44fe-b23f-5b5cc2b62d8a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d3eaeea7-4030-44fe-b23f-5b5cc2b62d8a/file_downloaded",
+    "bytes": 111667,
+    "sha256": "223d212a339f126eddb45d85526e7965877bc828898ee2871632db5649d77310",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-dry-2.csv",
+    "id": "fa92bfb3-a8ed-407f-be31-d5ca1ecb02f2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/fa92bfb3-a8ed-407f-be31-d5ca1ecb02f2/file_downloaded",
+    "bytes": 111520,
+    "sha256": "184fc402a02b105207769b87307fe18e81ae76f332add989cb3424d4c75ca4c8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-dry-3.csv",
+    "id": "ec904a00-fb7c-49b1-b2ff-713776499de4",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ec904a00-fb7c-49b1-b2ff-713776499de4/file_downloaded",
+    "bytes": 197249,
+    "sha256": "36071fe65b6af5fff60d9c289ed86659d63e193752623391ed376bffffee5fd7",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-dry-4.csv",
+    "id": "76c7ac06-a0b7-4273-941a-38c481538aad",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/76c7ac06-a0b7-4273-941a-38c481538aad/file_downloaded",
+    "bytes": 153787,
+    "sha256": "dc4248bead7360cc1ef5efbff0c068f862eba99c3db17bef1696a0c6f2c01799",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-dry-5.csv",
+    "id": "88e53611-e793-43e2-9249-03ed897c2c39",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/88e53611-e793-43e2-9249-03ed897c2c39/file_downloaded",
+    "bytes": 204589,
+    "sha256": "b671be4552871401e3dc0a864014b2824b8efeebfb3386791d7ed3aaa668c3ad",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-wet-1.csv",
+    "id": "1162c7d8-aba3-4380-8057-021ac7e91235",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/1162c7d8-aba3-4380-8057-021ac7e91235/file_downloaded",
+    "bytes": 258898,
+    "sha256": "77c916274c997bc898532a8bcb7bbdb8b0565a2843628b9c325dfc4000048417",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-wet-2.csv",
+    "id": "812a71b4-646a-4dc1-ad7d-8916ab750674",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/812a71b4-646a-4dc1-ad7d-8916ab750674/file_downloaded",
+    "bytes": 266299,
+    "sha256": "75b134ec826882098de72ec2e607947d2a67e79ab5cfb51d4184e55195ea02bc",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-wet-3.csv",
+    "id": "a10c6d69-a43b-42f6-9665-fe25b86b16c2",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a10c6d69-a43b-42f6-9665-fe25b86b16c2/file_downloaded",
+    "bytes": 255565,
+    "sha256": "563409916f6fedae9f491aa2bd14e53270ee969495d0955705eb1ea370070264",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-wet-4.csv",
+    "id": "41929af3-0e31-4525-ae2d-2956b30fff2b",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/41929af3-0e31-4525-ae2d-2956b30fff2b/file_downloaded",
+    "bytes": 230445,
+    "sha256": "fbbac5533783897ff13b8a23212f4acecf1e036a7fb39a6da43623ee5d0c3bf5",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-100-wet-5.csv",
+    "id": "29f7a37d-2582-42c0-939a-38a7d8c9b7a8",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/29f7a37d-2582-42c0-939a-38a7d8c9b7a8/file_downloaded",
+    "bytes": 213268,
+    "sha256": "0d1d542a6d8e199ddac4d24af67ae52a0106c55e46b9c3433830f285f6ed63be",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-dry-1.csv",
+    "id": "2460fafa-8184-4b27-a403-917629358e7d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/2460fafa-8184-4b27-a403-917629358e7d/file_downloaded",
+    "bytes": 55908,
+    "sha256": "ac6f6d6c87897d58328b1de06b6298bd7f65b15ae3af170a31d3708fbf36e07c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-dry-2.csv",
+    "id": "65a1d01b-e31e-4401-8664-d518bb3265bf",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/65a1d01b-e31e-4401-8664-d518bb3265bf/file_downloaded",
+    "bytes": 44647,
+    "sha256": "97bd4d33e372276143807e2421937d66626a5b024525f2976839fbf2931c70d8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-dry-3.csv",
+    "id": "0e9c8df0-738d-48db-bc10-baccd1d21d95",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0e9c8df0-738d-48db-bc10-baccd1d21d95/file_downloaded",
+    "bytes": 56966,
+    "sha256": "1b93c8da939bf4a326ba58b782fa9d6ad8bbafc9d16432e31ec32e036d6233fd",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-dry-4.csv",
+    "id": "13603c55-7ceb-422e-a17c-a18103e6823e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/13603c55-7ceb-422e-a17c-a18103e6823e/file_downloaded",
+    "bytes": 56118,
+    "sha256": "f94a45492deebec20b348af8b71a051cdcf6d6089f97524fe87fcce957784533",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-dry-5.csv",
+    "id": "3156bb9a-3482-4c4e-8f20-669e73e28d99",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/3156bb9a-3482-4c4e-8f20-669e73e28d99/file_downloaded",
+    "bytes": 46718,
+    "sha256": "878e28722b2b2af95d36c3f6c8791639c5941bb40240aff08195c6b0dc287b31",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-wet-1.csv",
+    "id": "a198e06f-f56f-45b2-9962-4c7f0edd74b1",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a198e06f-f56f-45b2-9962-4c7f0edd74b1/file_downloaded",
+    "bytes": 135168,
+    "sha256": "7f45c374f5fab7440039cbf2795eac028387ab785bb3cf891d728791f43b4337",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-wet-2.csv",
+    "id": "52af6cac-b345-4dbf-b4a4-8481049d9bcc",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/52af6cac-b345-4dbf-b4a4-8481049d9bcc/file_downloaded",
+    "bytes": 177935,
+    "sha256": "eada59951ea26c37f11bc7be599029ddfb2411dd164e71df902996ad28bfb5cd",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-wet-3.csv",
+    "id": "10bc1ad2-a8b6-46e2-b2c0-df8f6fcd4777",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/10bc1ad2-a8b6-46e2-b2c0-df8f6fcd4777/file_downloaded",
+    "bytes": 312978,
+    "sha256": "1f435fe8a248276eeba8a12e449cc5c7ca7116bb8e55ac3583110dc2f49e5ea2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-wet-4.csv",
+    "id": "ebcfbe20-48c6-4707-856b-f08306cce2cd",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ebcfbe20-48c6-4707-856b-f08306cce2cd/file_downloaded",
+    "bytes": 315935,
+    "sha256": "34307bbdf127282bd186275ff36296c9ee7f1c3cc44119222967e6159cf299b8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-20-wet-5.csv",
+    "id": "3f56be86-4d07-47c9-be46-c8d111073143",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/3f56be86-4d07-47c9-be46-c8d111073143/file_downloaded",
+    "bytes": 306024,
+    "sha256": "4a51d49a49edb04cfdb2dfbf9623ca82b941100e7088f5e9ebbbb965bec92726",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-dry-1.csv",
+    "id": "30e5fe23-b089-477d-bf71-c99389de5859",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/30e5fe23-b089-477d-bf71-c99389de5859/file_downloaded",
+    "bytes": 114477,
+    "sha256": "87773906e30bca2af707d673d337ca2e4ab203024aead8014c5c4a6ba0220535",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-dry-2.csv",
+    "id": "404b22d4-afbc-41d3-96ca-13542713a108",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/404b22d4-afbc-41d3-96ca-13542713a108/file_downloaded",
+    "bytes": 175893,
+    "sha256": "72786cedaa2927af328627462afc20d56e22c32e83f11ec6adefedb4032b75bc",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-dry-3.csv",
+    "id": "5ea857f0-7be0-4746-b8e7-9099c8e428cf",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5ea857f0-7be0-4746-b8e7-9099c8e428cf/file_downloaded",
+    "bytes": 93219,
+    "sha256": "afc228a1e2cce84994bf5936661f2ef8ad44de99e34bc17b5e0884b676ef4174",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-dry-4.csv",
+    "id": "6e37f37f-58b1-4f6d-9aa7-529ac6a8b84c",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/6e37f37f-58b1-4f6d-9aa7-529ac6a8b84c/file_downloaded",
+    "bytes": 134848,
+    "sha256": "04dd7624ea53dc547ce925b23c1402e57dc01e81ef0e0b363c9dc942a7397608",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-dry-5.csv",
+    "id": "380a4ae7-d382-475c-9c66-548f5b93185f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/380a4ae7-d382-475c-9c66-548f5b93185f/file_downloaded",
+    "bytes": 125390,
+    "sha256": "5ac43238b53324f21e077655117d64a4d2682b771081f99f7dff14a60bf227f1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-wet-1.csv",
+    "id": "f4a74aa4-634b-44c5-a8bf-c87faf9b326c",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f4a74aa4-634b-44c5-a8bf-c87faf9b326c/file_downloaded",
+    "bytes": 236249,
+    "sha256": "768e2cb09c7dc8e5b3998ebc9376c7d5624cc4417c41a90d7ea6a1b9a603de99",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-wet-2.csv",
+    "id": "36d935e4-1d08-45ed-81b5-9aa3aef50997",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/36d935e4-1d08-45ed-81b5-9aa3aef50997/file_downloaded",
+    "bytes": 449088,
+    "sha256": "34de0b593e1093a3255a166a2d503d3a4fd338a516a6b05a1e0e2db81ba716cf",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-wet-3.csv",
+    "id": "fd70a170-8ba9-4592-96f3-da3d39847355",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/fd70a170-8ba9-4592-96f3-da3d39847355/file_downloaded",
+    "bytes": 229832,
+    "sha256": "c3b0accf131ee93ef5edcbc5af91b0452a0502a1398b86b4593437588853fae0",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-wet-4.csv",
+    "id": "1628dfd0-1079-4a64-9a30-78ac56b13292",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/1628dfd0-1079-4a64-9a30-78ac56b13292/file_downloaded",
+    "bytes": 305851,
+    "sha256": "fd0df525b628a54b099f48f40f1c5470fa2f282d6626768f99e8a1914bca726e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-40-wet-5.csv",
+    "id": "27392cad-41f9-45a2-bada-a0996143761b",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/27392cad-41f9-45a2-bada-a0996143761b/file_downloaded",
+    "bytes": 237673,
+    "sha256": "8ebc431015a5944f2f7e023cfb02671fdced4e27ac962992b48f4bbc801ad4ad",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-dry-1.csv",
+    "id": "bf02bac3-d6b4-43b9-ac62-db5527c60352",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/bf02bac3-d6b4-43b9-ac62-db5527c60352/file_downloaded",
+    "bytes": 1313504,
+    "sha256": "04df1fe1cc947050cdeb1d706265a066c19c8b4e576ddb2acf98e01b6a837dc8",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-dry-2.csv",
+    "id": "d672cf0b-f281-4182-8571-2f0eecd8152c",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d672cf0b-f281-4182-8571-2f0eecd8152c/file_downloaded",
+    "bytes": 735684,
+    "sha256": "f9b24ab6c7169714856531ddbdcf92d3c60d6ca05073d56425443895ffe7c675",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-dry-3.csv",
+    "id": "88d55ac4-e268-45c6-8d2a-37c0bc957730",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/88d55ac4-e268-45c6-8d2a-37c0bc957730/file_downloaded",
+    "bytes": 1010855,
+    "sha256": "3446d2b45cafb82172d566e2aff1e942e700befcddca9002ddbf8349dfa39345",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-dry-4.csv",
+    "id": "963b383d-2190-4b5a-972b-837286e7fe50",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/963b383d-2190-4b5a-972b-837286e7fe50/file_downloaded",
+    "bytes": 360194,
+    "sha256": "2b8327edf06b5f78a49ffbf82ec5dc8cdc8e3ad54bfb9d075f9424b35fd8d235",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-dry-5.csv",
+    "id": "423c04a7-3aef-4f79-a88f-8ebb4dd63cf4",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/423c04a7-3aef-4f79-a88f-8ebb4dd63cf4/file_downloaded",
+    "bytes": 1189411,
+    "sha256": "c44e83af19cde17a97a066d244a3c876375b4ee50f37b1adb9081b5576c139e1",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-wet-1.csv",
+    "id": "4c80c6ac-d0e0-4698-801f-b9011f523d34",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/4c80c6ac-d0e0-4698-801f-b9011f523d34/file_downloaded",
+    "bytes": 353277,
+    "sha256": "15ac86ffa4c7252c2974ca1a098f3c9117767b51c1b1db7c041aed18bd4bf488",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-wet-2.csv",
+    "id": "040c885b-0879-4042-a73a-530e30510ee7",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/040c885b-0879-4042-a73a-530e30510ee7/file_downloaded",
+    "bytes": 404659,
+    "sha256": "37eb7b585460fa073d5ba7c4489f0c789d772cd136f9f22aa6b3c7e62e677d64",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-wet-3.csv",
+    "id": "ae803146-0612-4b13-860c-ce89ef557098",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ae803146-0612-4b13-860c-ce89ef557098/file_downloaded",
+    "bytes": 647981,
+    "sha256": "36fd44fd01c72d64e97ebbf43ca96b06450d73d00cc1c7e7ad52df93ba21a9ce",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-wet-4.csv",
+    "id": "19054136-69d0-439d-95f5-f052a59c83cc",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/19054136-69d0-439d-95f5-f052a59c83cc/file_downloaded",
+    "bytes": 374214,
+    "sha256": "d7f6847910c42e745b56a47ed298dc5b5955f5bff6b4d6f38d2ed9cff66046e2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-60-wet-5.csv",
+    "id": "a2b88559-5c8b-4ca8-8a59-f5ccef576028",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a2b88559-5c8b-4ca8-8a59-f5ccef576028/file_downloaded",
+    "bytes": 239625,
+    "sha256": "c07ab695ebd5b513fd0acdfe919254e4c0b4824fcff6a044ae767d4010106f1c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-dry-1.csv",
+    "id": "cba70899-fa2d-4775-850f-852044bf6cac",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/cba70899-fa2d-4775-850f-852044bf6cac/file_downloaded",
+    "bytes": 387215,
+    "sha256": "2a3e78f8a7de6abb4c1c43490ab5ed381c7940b1d047ab10077cbc8df6cccf0e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-dry-2.csv",
+    "id": "029dd628-d832-46c7-960f-5f6bbfc4fb8e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/029dd628-d832-46c7-960f-5f6bbfc4fb8e/file_downloaded",
+    "bytes": 781586,
+    "sha256": "c1f4978ac661e7ee51b09442d8d236784d6011718e13f002d35da59b97289a51",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-dry-3.csv",
+    "id": "b429f5eb-bae6-4013-b475-6fdaa52c2fcd",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b429f5eb-bae6-4013-b475-6fdaa52c2fcd/file_downloaded",
+    "bytes": 644121,
+    "sha256": "134593a72040979de6c81c3d8e84738c9d04aa3445b999aade12f99fb67ceb0c",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-dry-4.csv",
+    "id": "ff151568-8393-408e-81ac-5a9ae2623f89",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ff151568-8393-408e-81ac-5a9ae2623f89/file_downloaded",
+    "bytes": 853124,
+    "sha256": "90e0cc20ce968c9de19d7737bd497a49104e2567ae8234eb914c2b662364b69f",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-dry-5.csv",
+    "id": "c5f5d8a9-5efa-4863-93c7-c3c0910f27ea",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/c5f5d8a9-5efa-4863-93c7-c3c0910f27ea/file_downloaded",
+    "bytes": 539829,
+    "sha256": "2045d7ade1e030e768d524308b0b184b359112ed4cb34dd8481a026054024253",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-wet-1.csv",
+    "id": "5424c578-d5f0-4672-ad0a-6cf23d31629e",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5424c578-d5f0-4672-ad0a-6cf23d31629e/file_downloaded",
+    "bytes": 219932,
+    "sha256": "7c6f47825463b4dd9d121c443a5cabf4b53f5a53eccd5c77e4d845cf903d7cae",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-wet-2.csv",
+    "id": "5fe66afb-d4ed-463d-a17b-714e74325ea4",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5fe66afb-d4ed-463d-a17b-714e74325ea4/file_downloaded",
+    "bytes": 241107,
+    "sha256": "97538d8e84c08582ac55da1a50c58dfc22acc75422d4fda494479f09833bdf17",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-wet-3.csv",
+    "id": "154fc534-b97c-4d9c-a5c8-068599421a90",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/154fc534-b97c-4d9c-a5c8-068599421a90/file_downloaded",
+    "bytes": 190357,
+    "sha256": "efa4ef7fb6bc4176e2d80f3bf244cba2e64e322b8e865b6269649b69c0e13500",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-wet-4.csv",
+    "id": "0ee7c2de-a4db-49d1-99c5-71fbe3490ea5",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0ee7c2de-a4db-49d1-99c5-71fbe3490ea5/file_downloaded",
+    "bytes": 206771,
+    "sha256": "6270db34cd78eb050fb3cb59e2e5591425b681ec8fbcd3fdbdab5bc6da98f42e",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/strain-stress/W-80-wet-5.csv",
+    "id": "5bd2465e-2af6-440f-9869-3268947fb62b",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/5bd2465e-2af6-440f-9869-3268947fb62b/file_downloaded",
+    "bytes": 236275,
+    "sha256": "a0574f1b0e74b68da646b50ac5247ed39b133ec4d31c5b7f0ef612dec42d69a1",
+    "description": null
+  },
+  {
+    "file": "1-Water Vapor Sorption/moisture content.csv",
+    "id": "ddf19bfe-6d6c-405b-bb94-1cbbc05e5738",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/ddf19bfe-6d6c-405b-bb94-1cbbc05e5738/file_downloaded",
+    "bytes": 3933,
+    "sha256": "468408ca87a4c9273d6273624c41bf5e1fc5fcd6037f4aad00bce4d905c621d5",
+    "description": null
+  },
+  {
+    "file": "1-Water Vapor Sorption/weight.csv",
+    "id": "f9ba4da8-8d9f-40c3-8f89-3d5f585494ab",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/f9ba4da8-8d9f-40c3-8f89-3d5f585494ab/file_downloaded",
+    "bytes": 1705,
+    "sha256": "442807b0571b14ed26f987d700a5a93b8aefb547abfe4c4833250e0a830d0dcf",
+    "description": null
+  },
+  {
+    "file": "2- Mass Diffusion/10th_absorb_weight.csv",
+    "id": "a41654f4-2f9c-4766-ab15-844d9d94b5f8",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a41654f4-2f9c-4766-ab15-844d9d94b5f8/file_downloaded",
+    "bytes": 1669,
+    "sha256": "63683785610721a1ce0fcb4e14f206c4252acaf2e745e674dd1ab40a7e707555",
+    "description": null
+  },
+  {
+    "file": "2- Mass Diffusion/10th_desorb_weight.csv",
+    "id": "cc811407-0549-4639-a13e-569dfe81bb38",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/cc811407-0549-4639-a13e-569dfe81bb38/file_downloaded",
+    "bytes": 1772,
+    "sha256": "99b2a9f34a898b51bbb4fd3ce59fb079b36a657fc340e88a63739f4b6e659399",
+    "description": null
+  },
+  {
+    "file": "2- Mass Diffusion/1st_absorb_weight.csv",
+    "id": "a45bde99-f008-4a5e-b2f7-b09e6095061d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/a45bde99-f008-4a5e-b2f7-b09e6095061d/file_downloaded",
+    "bytes": 1324,
+    "sha256": "5e52d458c1e819d9f48f90d5335c4bc15ba01d0f20d55a1def1cf890783cb3fe",
+    "description": null
+  },
+  {
+    "file": "2- Mass Diffusion/analysis_10thcycle _absorb_massdiffusion.csv",
+    "id": "82f0e928-7319-47f7-9dae-fa965d058a5f",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/82f0e928-7319-47f7-9dae-fa965d058a5f/file_downloaded",
+    "bytes": 5224,
+    "sha256": "58223be9c464f52072a90d3fc0c1fca0f01ff91e698031385c10b4302e483cf8",
+    "description": null
+  },
+  {
+    "file": "2- Mass Diffusion/analysis_10thcycle _desorb_massdiffusion.csv",
+    "id": "8d96d1f6-29e9-4263-b9fc-e55ecb494332",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/8d96d1f6-29e9-4263-b9fc-e55ecb494332/file_downloaded",
+    "bytes": 4038,
+    "sha256": "6e977489c37b9ebb98b7fa78e565022f95dd29a5bc92fdb600a58c562b228f2d",
+    "description": null
+  },
+  {
+    "file": "2- Mass Diffusion/analysis_1stcycle_absorb_massdiffusion.csv",
+    "id": "b0d6c4ef-34d9-41f3-93d1-4155b07aa705",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/b0d6c4ef-34d9-41f3-93d1-4155b07aa705/file_downloaded",
+    "bytes": 3173,
+    "sha256": "e60a2732bfb8d5c9b73470eab6abb1f1d54addd91ce7cc4a9754a8aa6913559c",
+    "description": null
+  },
+  {
+    "file": "3-Hygroscopic Expansion/length and width.csv",
+    "id": "27933e29-7e0f-4f52-b4c6-2d70ece6887d",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/27933e29-7e0f-4f52-b4c6-2d70ece6887d/file_downloaded",
+    "bytes": 2077,
+    "sha256": "b641d6a5e72a75883ffa1a940996cc47ef093a0b45afa04a9def998f2dd3da08",
+    "description": null
+  },
+  {
+    "file": "3-Hygroscopic Expansion/longitude and transverse expansion.csv",
+    "id": "d065ef85-ce37-4d80-86d1-d19567f4739a",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/d065ef85-ce37-4d80-86d1-d19567f4739a/file_downloaded",
+    "bytes": 1311,
+    "sha256": "d2791bb6aca8ff3ed88336b62f1ed041dea3b0793d0c4877670b920c99fc09e2",
+    "description": null
+  },
+  {
+    "file": "4-Tensile Property/Tensile modulus.csv",
+    "id": "0e2ddbf2-0069-48a5-badb-48f7150aada5",
+    "url": "https://data.mendeley.com/public-files/datasets/t7fr46vjcs/files/0e2ddbf2-0069-48a5-badb-48f7150aada5/file_downloaded",
+    "bytes": 3086,
+    "sha256": "4253459d3a296f69df5843abda9e398d7496173af16a81592416ab47c205f0e2",
+    "description": null
+  }
+]
