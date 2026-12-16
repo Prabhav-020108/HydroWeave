@@ -74,6 +74,23 @@ def mutate(key, change):
         return entry(db, key)
 
 
+def save_observation(key, run_id, reading, note):
+    if not isinstance(reading, str) or not reading.strip() or len(reading) > 4096:
+        raise ValueError("Choose a valid lab reading.")
+    if not isinstance(note, str) or len(note) > 1500:
+        raise ValueError("Keep the observation within 1,500 characters.")
+
+    def append(study):
+        row = next((r for r in study["scenarios"] if r["id"] == run_id), None)
+        if row is None:
+            raise ValueError("Choose a saved simulation.")
+        row.setdefault("observations", []).append({
+            "time": timestamp(), "reading": reading, "note": note.strip(),
+        })
+
+    return mutate(key, append)
+
+
 def remove(key):
     with connection() as db:
         cursor = db.execute("DELETE FROM studies WHERE id=?", (key,))

@@ -116,6 +116,61 @@ def chart(title, xlabel, ylabel, series, discrete=()):
     return drawing
 
 
+def thermal_payload(study, sc, result, kind):
+    """All formats use the same displayed samples and full-step metrics."""
+    if kind == "json":
+        data = dict(study=study["title"], lab="thermal", config=asdict(sc), result=result)
+        return json.dumps(data, ensure_ascii=False, allow_nan=False, indent=2).encode(), "application/json", "thermal-cycle.json"
+    times = result["times"]
+    if kind in ("series", "field"):
+        if kind == "series":
+            rows = [dict(time_min=t, **{key+"_c": result[key][i] for key in ("air", "surface", "core", "lumped")})
+                    for i, t in enumerate(times)]
+        else:
+            rows = [dict(time_min=t, depth_mm=z, temperature_c=v)
+                    for t, field in zip(times, result["profile"]) for z, v in zip(result["depth_mm"], field)]
+        return csv_text(rows).encode(), "text/csv", "thermal-"+kind+".csv"
+    if kind != "pdf":
+        raise ValueError("Choose a thermal export format.")
+    stream = BytesIO()
+    doc = SimpleDocTemplate(stream, pagesize=(210*mm, 297*mm), leftMargin=15*mm, rightMargin=15*mm,
+                            topMargin=15*mm, bottomMargin=15*mm, title="HydroWeave thermal cycle")
+    styles = getSampleStyleSheet()
+    content = []
+
+    def paragraph(text, style="BodyText"):
+        content.append(Paragraph(escape(text), styles[style]))
+
+    p, q = result["properties"], result["metrics"]
+    paragraph("HydroWeave | Thermal cycle", "Title")
+    paragraph(study["title"]+" / "+sc.name, "Heading2")
+    paragraph(f'{p["label"]}, {sc.thickness_mm:g} mm. Density {p["rho"]} kg/m³, conductivity {p["k"]} W/(m K), '
+              f'heat capacity {p["cp"]} J/(kg K).')
+    paragraph(f'{sc.initial_c:g} to {sc.target_c:g} °C in {sc.ramp_min:g} min, hold for {sc.hold_min:g} min, '
+              f'{sc.cool_min:g} min in {sc.cooling} air at {sc.ambient_c:g} °C. Assumed heating / cooling coefficients '
+              f'{result["heating_h"]:g} / {result["cooling_h"]:g} W/(m² K).')
+    content.append(Spacer(1, 10))
+    content.append(chart("Simulated temperature history", "Elapsed time (min)", "Temperature (°C)",
+                         [(list(zip(times, result[k])), label) for k, label in
+                          [("core", "Core"), ("surface", "Surface"), ("air", "Air")]]))
+    paragraph("Cycle metrics", "Heading2")
+    for key, label in [("heat_to_5_min", "Core within 5 °C of target from start"),
+                       ("cool_to_5_min", "Core within 5 °C of ambient from transfer")]:
+        paragraph(label+" - "+("not reached" if q[key] is None else f"{q[key]:.2f} min"))
+    paragraph(f'Maximum surface-to-core gap {q["max_gap_c"]:.4g} °C at {q["gap_time_min"]:.2f} min. '
+              f'Core at transfer {q["transfer_core_c"]:.2f} °C, final core {q["end_core_c"]:.2f} °C.')
+    paragraph(f'Heating / cooling Biot numbers {q["bi_heating"]:.4g} / {q["bi_cooling"]:.4g}. '
+              f'Maximum lumped-to-core difference {q["lumped_max_error_c"]:.4g} °C.')
+    paragraph("Model and scope", "Heading2")
+    paragraph(f'Version {result["version"]}. Symmetric plane wall, {result["cells"]} cells, backward Euler, '
+              f'{result["dt_s"]:g} s steps. Constant properties, two convective faces. No radiation, edge losses, '
+              'phase changes or hardness prediction. Simulation only. Air coefficients are scenario assumptions.')
+    paragraph(p["reference"])
+    paragraph(p["url"], "Normal")
+    doc.build(content)
+    return stream.getvalue(), "application/pdf", "thermal-cycle.pdf"
+
+
 def passport(data, result, evidence):
     doc = BytesIO()
     styles = getSampleStyleSheet()

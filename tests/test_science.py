@@ -10,7 +10,7 @@ from evidence import LAYUPS, PHASES, RAW, diffusion_curves, manifest, measuremen
 from model import Scenario, analytical_fraction, field, run
 from mechanics import modulus_analysis
 from reports import payload
-from storage import list_studies, mutate, new_study, remove
+from storage import list_studies, mutate, new_study, remove, save_observation
 
 
 def test_archive_and_source_groups():
@@ -112,6 +112,23 @@ def test_storage_round_trip(monkeypatch, tmp_path):
     assert list_studies()[0]["draft"]["minutes"] == 20
     remove(key)
     assert list_studies() == []
+
+
+def test_lab_notebook_is_run_scoped(monkeypatch, tmp_path):
+    monkeypatch.setenv("HYDROWEAVE_DB", str(tmp_path / "workspace.db"))
+    study = new_study("Notebook")
+    key = study["id"]
+    mutate(key, lambda s: s["scenarios"].extend([{"id": "first"}, {"id": "second"}]))
+    save_observation(key, "first", "Probe A", "  A note  ")
+    save_observation(key, "first", "Probe B", "")
+    with pytest.raises(ValueError):
+        save_observation(key, "missing", "Reading", "")
+    with pytest.raises(ValueError):
+        save_observation(key, "second", "Reading", "x" * 1501)
+    first, second = list_studies()[0]["scenarios"]
+    assert [o["reading"] for o in first["observations"]] == ["Probe A", "Probe B"]
+    assert first["observations"][0]["note"] == "A note"
+    assert "observations" not in second
 
 
 def test_exports_match_displayed_results():

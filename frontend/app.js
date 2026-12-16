@@ -30,7 +30,7 @@ const fmt = (value, digits=2) => Number(value).toLocaleString("en-IN",{maximumFr
 const exp = number => Number(number).toExponential(2);
 const nav = [
   ["research","Research Workspace","home"],["setup","Experiment Setup","sliders"],
-  ["lab","Virtual Lab","monitor"],["results","Results Studio","chart"],["reports","Reports","file"],
+  ["lab","Virtual Lab","monitor"],["thermal","Thermal Cycling","flask"],["results","Results Studio","chart"],["reports","Reports","file"],
   ["data","Data & Sources","database"]
 ];
 const ui = {drafts:{}, tab:"overview", view:"slab", frame:0, archived:false, evidence:"vapour", filter:{direction:"longitudinal",temperature:"20",condition:"dry",replicate:"1",layup:"8"}, compare:"", exportToken:null};
@@ -92,9 +92,9 @@ function shell(d,content){
     iconButton("help","help","Workspace help")+'<details class="menu-wrap"><summary class="avatar" aria-label="Workspace menu" style="display:grid;place-items:center">'+safe(initials)+'</summary>'+
     '<div class="menu"><button data-action="nav" data-value="research">Research Workspace</button><button data-action="nav" data-value="data">Data &amp; Sources</button></div></details></div></header>'+
     '<div class="shell"><aside class="sidebar"><div class="nav-label">Workspace</div>'+
-    nav.map(([page,label,symbol],i)=>(i===5?'<hr class="nav-divider"><div class="nav-label">Resources</div>':"")+
+    nav.map(([page,label,symbol],i)=>(page==="data"?'<hr class="nav-divider"><div class="nav-label">Resources</div>':"")+
     '<button class="nav-item" data-action="nav" data-value="'+page+'" aria-current="'+(d.page===page?"page":"false")+'" aria-label="'+label+'" title="'+label+'">'+icon(symbol)+'<span>'+label+'</span></button>').join("")+
-    '<div class="side-bottom">'+icon("leaf")+'<strong>Flax composite research</strong><small>Moisture transport and material response</small></div></aside>'+
+    '<div class="side-bottom">'+icon("leaf")+'<strong>Materials research</strong><small>Moisture and heat transfer</small></div></aside>'+
     '<main class="content">'+(d.notice && ui.dismissed!==d.notice.text?'<div role="status" class="callout notice '+(d.notice.error?"warn":"good")+'"><span>'+icon(d.notice.error?"info":"check")+' '+safe(d.notice.text)+'</span><button data-action="dismiss" aria-label="Dismiss notification">'+icon("close")+'</button></div>':"")+
     content+'</main></div><dialog id="hw-dialog" aria-labelledby="hw-dialog-title"></dialog><div class="busy" role="status" hidden></div>';
 }
@@ -104,7 +104,7 @@ function research(d){
     const menu='<details class="menu-wrap"><summary class="icon-button" aria-label="Manage '+safe(s.title)+'">'+icon("more")+'</summary><div class="menu">'+
       [["rename","Rename"],["duplicate","Duplicate"],["archive",s.archived?"Restore":"Archive"],["delete","Delete"]].map(([type,text])=>
       '<button class="'+(type==="delete"?"red":"")+'" data-action="'+type+'" data-id="'+s.id+'">'+text+'</button>').join("")+'</div></details>';
-    return '<article class="card study-card"><div class="feature-body"><div class="study-title"><div><h3>'+safe(s.title)+'</h3><p class="small">'+safe(d.material)+' · '+safe(d.layups[s.layup])+'</p></div>'+menu+'</div>'+
+    return '<article class="card study-card"><div class="feature-body"><div class="study-title"><div><h3>'+safe(s.title)+'</h3><p class="small">'+(s.thermal_count?s.thermal_count+" thermal · "+(s.runs-s.thermal_count)+" moisture runs":safe(d.material)+' · '+safe(d.layups[s.layup]))+'</p></div>'+menu+'</div>'+
       '<div class="small">Updated '+safe(date(s.updated))+' · '+(s.has_upload?"CSV attached":"Published dataset")+'</div><div class="feature-bottom">'+
       badge(s.archived?"Archived":s.runs?fmt(s.runs,0)+" completed "+(s.runs===1?"run":"runs"):"Draft",s.archived?"gray":s.runs?"":"blue")+
       iconButton("open","arrow","Open "+s.title,"circle-btn",'data-id="'+s.id+'"')+'</div></div></article>';
@@ -116,16 +116,16 @@ function research(d){
   ].map(([img,title,note,kind,label])=>'<article class="card feature">'+assetImage(d,img,"Illustrative composite material")+
     '<div class="feature-body"><h3>'+title+'</h3><p>'+note+'</p><div class="feature-bottom">'+badge(label,"blue")+
     iconButton("evidence_jump","arrow","View "+title,"circle-btn",'data-value="'+kind+'"')+'</div></div></article>').join("");
-  return heading("Research Workspace","Start a study or resume your flax composite research.",
+  return heading("Research Workspace","Explore moisture transport and heat transfer in one study.",
           button("Data Library","nav","database","",'data-value="data"')+button("New Research Study","new","plus","primary"))+
-    '<div class="metric-grid">'+metric(all.length,"Active studies","flask")+metric(1,"Published dataset","database","blue")+
+    labEntrances(d)+'<div class="metric-grid">'+metric(all.length,"Active studies","flask")+metric(1,"Published dataset","database","blue")+
     metric(all.reduce((sum,s)=>sum+s.runs,0),"Completed simulations","check","green")+metric(4,"Evidence families","stack","gray")+'</div>'+
     '<div class="section-head"><h2>Recent Studies</h2>'+ (d.summaries.some(s=>s.archived)?
       button(ui.archived?"Hide archived":"Show archived","toggle_archive",null,"ghost"):"")+'</div>'+
     (cards?'<div class="grid3">'+cards+'</div>':empty("Create your first research study","Start with the published immersion experiment or attach your own measurements.",
       button("Start with published data","new","arrow","primary")))+
     '<section class="block-gap"><div class="section-head"><div><h2>Explore the Evidence</h2><small>University of Bristol experimental dataset · Version 2</small></div></div><div class="grid3">'+features+'</div></section>'+
-    '<div class="block-gap">'+callout("About HydroWeave","Configure an exposure, run the diffusion solver, inspect the moisture field and export a reproducible report.","leaf")+'</div>';
+    '<div class="block-gap">'+callout("About HydroWeave","Study moisture transport or compare heating and air cooling. Both labs work offline and save observations with each run.","leaf")+'</div>';
 }
 function getDraft(d){
   return ui.drafts[d.active.id] ||= {...d.defaults,...d.active.draft};
@@ -173,31 +173,13 @@ function runPicker(d){
   return d.active?.scenarios?.length ? '<label class="small">Saved run <select data-run aria-label="Saved run">'+
     d.active.scenarios.map((r,i)=>option(r.id,(i+1)+". "+r.config.name,r.id===d.run_id?d.run_id:"")).join("")+'</select></label>':"";
 }
-function lab(d){
-  if(!d.run) return heading("Virtual Laboratory","Simulate moisture transport through the laminate.")+
-    empty("No simulation selected","Run an experiment to inspect the moisture field and play the solver timeline.",
-      button("Open Experiment Setup","nav","arrow","primary",'data-value="setup"'),"monitor");
-  const r=d.run, cfg=d.run_config;
+function fieldViewer(){
   const controls=segments([["slab","3D slab view"],["heatmap","Cross-section"],["top","Top view"],["profile","Profile"],["uptake","Experimental vs Model"]],ui.view,"view");
   const visual=["slab","heatmap","top"].includes(ui.view);
-  return heading("Virtual Laboratory","Inspect the computed moisture field at any time in the exposure.",
-    '<span class="status">'+icon("check")+'Simulation completed</span>')+
-    '<div class="lab-grid"><div class="stack"><section class="card"><div class="segment-wrap">'+controls+'</div><div class="viewer">'+
+  return '<div class="segment-wrap">'+controls+'</div><div class="viewer">'+
     (visual?'<span class="view-title">MOISTURE CHANGE · MASS %</span><canvas width="820" height="340" role="img" aria-label="Colour map of the numerical moisture field"></canvas>'+
       '<div class="scale"><div class="scale-bar"></div><div class="scale-values"><span data-scale-max></span><span data-scale-mid></span><span data-scale-min></span></div></div>':
-      '<div class="chart tall" data-chart="'+ui.view+'"></div>')+'</div>'+
-    '<div class="timeline"><div class="actions">'+iconButton("play","play","Play solver frames")+iconButton("pause","pause","Pause playback")+iconButton("reset","reset","Reset to time zero")+'</div>'+
-    '<input type="range" min="0" max="'+(r.times.length-1)+'" step="1" value="'+ui.frame+'" aria-label="Simulation time" data-frame>'+
-    '<output data-time></output></div></section>'+
-    callout("Through-thickness diffusion","The cross-section and slab project a one-dimensional field uniformly across width. The top view displays the exposed face.")+'</div>'+
-    '<aside class="stack"><section class="card pad"><h2>Simulation Overview</h2>'+runPicker(d)+
-    '<dl class="kv"><dt>Moisture change</dt><dd data-average></dd><dt>Effective diffusivity</dt><dd>'+exp(r.diffusivity_mm2_s)+' mm²/s</dd>'+
-    '<dt>Mass balance residual</dt><dd>'+exp(r.balance)+' pp</dd><dt>Analytical discrepancy</dt><dd>'+exp(r.benchmark)+' pp</dd>'+
-    '<dt>Through-thickness cells</dt><dd>'+r.depth_mm.length+'</dd></dl></section>'+
-    '<section class="card pad"><h2>Control Panel</h2>'+rowList([["Laminate",d.layups[cfg.layup]],["Exposure",d.phases[cfg.phase]],["Model","Fickian slab"]])+
-    '<div class="stack">'+button("Results Studio","nav","chart","primary w-full",'data-value="results"')+
-    button("Change Parameters","nav","sliders","w-full",'data-value="setup"')+'</div></section>'+
-    r.warnings.map(w=>callout("",safe(w),"info","warn")).join("")+'</aside></div>';
+      '<div class="chart tall" data-chart="'+ui.view+'"></div>')+'</div>';
 }
 function results(d){
   const r=d.run;
@@ -442,8 +424,7 @@ function updateFrame(root,d){
   const index=Math.min(ui.frame,r.times.length-1);
   const values=r.profile[index];
   root.querySelector("[data-frame]").value=index;
-  root.querySelector("[data-time]").textContent=fmt(r.times[index],1)+" / "+fmt(r.times.at(-1),1)+" min";
-  root.querySelector("[data-average]").textContent=fmt(r.average[index],3)+"%";
+  if(updateStation(root,d,index))return;
   if(ui.view==="profile"){
     graph(root,"profile",[line("Numerical simulation",r.depth_mm,values,COLORS.teal)],"Depth (mm)","Moisture change (%)",
       {yaxis:{range:[Math.min(r.initial,r.surface),Math.max(r.initial,r.surface)],gridcolor:"#e8efef",title:{text:"Moisture change (%)"}}});
@@ -552,6 +533,24 @@ export default function component({parentElement,data:d,setTriggerValue}){
   ui.lastPage=d.page;
   if(ui.lastRun!==d.run_id){ui.frame=0;ui.lastRun=d.run_id;}
   let timer=null, pending=false;
+  function pause(){
+    clearInterval(timer);timer=null;
+    root.querySelector(".instrument")?.stopTest?.();
+  }
+  function play(){
+    if(timer || !d.run)return;
+    if(ui.frame===d.run.times.length-1)ui.frame=0;
+    if(ui.lab.station==="bench")ui.lab.immersed=true;
+    updateFrame(root,d);
+    const interval=ui.lab.station==="fields"&&ui.view==="profile"?155:100;
+    timer=setInterval(()=>{
+      if(!root.isConnected){pause();return;}
+      ui.frame++;
+      updateFrame(root,d);
+      if(ui.frame>=d.run.times.length-1)pause();
+    },interval/ui.lab.speed);
+  }
+  function disposeLab(){pause();root.bench?.dispose();delete root.bench;root.thermalCleanup?.();delete root.thermalCleanup;}
   let click, change, input, dragover, drop;
 
   const send=(type,fields={})=>{
@@ -565,10 +564,12 @@ export default function component({parentElement,data:d,setTriggerValue}){
     setTriggerValue("action",{type,...fields});
   };
   function render(){
-    const views={research,setup,lab,results,reports,data:sources};
+    disposeLab();
+    const views={research,setup,lab,thermal,results,reports,data:sources};
     root.innerHTML=shell(d,(views[d.page]||research)(d));
     charts(root,d);
-    if(d.page==="lab"&&d.run)updateFrame(root,d);
+    if(d.page==="lab"&&d.run)mountLab(root,d,render,send,pause);
+    if(d.page==="thermal"&&d.active)mountThermal(root,d,send,render);
     if(d.export&&ui.exportToken!==d.export.token){
       ui.exportToken=d.export.token;
       const bytes=Uint8Array.from(atob(d.export.data),char=>char.charCodeAt(0));
@@ -606,6 +607,11 @@ export default function component({parentElement,data:d,setTriggerValue}){
     const item=event.target.closest("[data-action]");
     if(!item||item.disabled||pending)return;
     const action=item.dataset.action,value=item.dataset.value,id=item.dataset.id;
+    if(d.page==="lab"&&action.startsWith("lab-")){
+      pause();
+      labClick(root,d,action,value,render,send);
+      return;
+    }
     if(action==="nav"){if(value!==d.page)send("navigate",{page:value});return;}
     if(action==="dismiss"){ui.dismissed=d.notice?.text;item.closest(".notice").remove();return;}
     if(action==="evidence_jump"){
@@ -613,15 +619,16 @@ export default function component({parentElement,data:d,setTriggerValue}){
       if(d.page==="data")render();else send("navigate",{page:"data"});
       return;
     }
-    if(action==="new"){
-      modal(root,"New Research Study",field("Study title","title",item.textContent.includes("published")?"Flax Composite Ageing":"","Flax Composite Ageing")+
+    if(action==="new"||action==="new-thermal"){
+      const hot=action==="new-thermal";
+      modal(root,"New Research Study",field("Study title","title",hot?"Thermal cycling":item.textContent.includes("published")?"Flax Composite Ageing":"","Flax Composite Ageing")+
         field("Researcher or team (optional)","author","","Your name or lab"),
-        (form,dialog)=>{dialog.close();send("create",{title:form.get("title"),author:form.get("author")});},"Create Study");
+        (form,dialog)=>{dialog.close();send("create",{thermal:hot,title:form.get("title"),author:form.get("author")});},"Create Study");
       return;
     }
     if(action==="help"){
       modal(root,"Using HydroWeave","<p>Create a study, choose a published exposure, then run the simulation. Use Virtual Lab to inspect the solved field and Results Studio to review evidence and fit diagnostics.</p>"+
-        '<p style="margin-top:9px">Reports exports your selected run. Data &amp; Sources opens the dataset independently of any simulation.</p>');
+        '<p style="margin-top:9px">Open Thermal Cycling to study heating and air cooling. Compare two schedules and download temperature histories or a thermal report. The Reports tab contains moisture exports.</p>');
       return;
     }
     if(action==="open"){delete ui.drafts[id];send("open",{id});return;}
@@ -676,25 +683,21 @@ export default function component({parentElement,data:d,setTriggerValue}){
       send("tensile",{direction:f.direction,temperature:f.temperature,condition:f.condition,replicate:f.replicate});
       return;
     }
-    if(action==="pause"||action==="reset"||action==="view"){clearInterval(timer);timer=null;}
+    if(action==="pause"||action==="reset"||action==="view")pause();
     if(action==="pause")return;
-    if(action==="reset"){ui.frame=0;updateFrame(root,d);return;}
+    if(action==="reset"){ui.frame=0;ui.lab.immersed=false;updateFrame(root,d);return;}
     if(action==="view"){ui.view=value;render();return;}
     if(action==="result_tab"){ui.tab=value;render();return;}
     if(action==="source_tab"){ui.evidence=value;render();return;}
-    if(action==="play"){
-      if(timer || !d.run)return;
-      if(ui.frame===d.run.times.length-1)ui.frame=0;
-      updateFrame(root,d);
-      timer=setInterval(()=>{
-        if(!root.isConnected||ui.frame===d.run.times.length-1){clearInterval(timer);timer=null;return;}
-        ui.frame++;
-        updateFrame(root,d);
-      },ui.view==="profile"?155:85);
-    }
+    if(action==="play")play();
   };
   change=event=>{
     const element=event.target;
+    if(element.matches("[data-speed]")){
+      ui.lab.speed=Number(element.value);
+      if(timer){pause();play();}
+      return;
+    }
     if(element.matches("[data-run]")){send("select_run",{id:element.value});return;}
     if(element.matches("[data-filter]")){
       ui.filter[element.dataset.filter]=element.value;
@@ -726,7 +729,7 @@ export default function component({parentElement,data:d,setTriggerValue}){
   };
   input=event=>{
     const element=event.target;
-    if(element.matches("[data-frame]")){ui.frame=Number(element.value);updateFrame(root,d);return;}
+    if(element.matches("[data-frame]")){pause();ui.frame=Number(element.value);updateFrame(root,d);return;}
     if(element.matches("[data-time-range]")){
       getDraft(d).minutes=element.value;
       root.querySelector('[data-config="minutes"]').value=element.value;
@@ -760,7 +763,7 @@ export default function component({parentElement,data:d,setTriggerValue}){
   root.addEventListener("dragover",dragover);
   root.addEventListener("drop",drop);
   const teardown=()=>{
-    clearInterval(timer);
+    disposeLab();
     root.removeEventListener("click",click);
     root.removeEventListener("change",change);
     root.removeEventListener("input",input);

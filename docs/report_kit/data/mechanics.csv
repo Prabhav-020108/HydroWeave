@@ -1,0 +1,101 @@
+specimen,direction,temperature,condition,y,doi,file,row,column
+1,longitudinal,20,50% RH,16.302,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,2,5
+2,longitudinal,20,50% RH,15.065,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,3,5
+3,longitudinal,20,50% RH,13.124,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,4,5
+4,longitudinal,20,50% RH,12.69,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,5,5
+5,longitudinal,20,50% RH,11.714,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,6,5
+6,longitudinal,40,50% RH,14.382,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,7,5
+7,longitudinal,40,50% RH,13.815,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,8,5
+8,longitudinal,40,50% RH,10.825,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,9,5
+9,longitudinal,40,50% RH,11.343,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,10,5
+10,longitudinal,40,50% RH,11.206,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,11,5
+11,longitudinal,60,50% RH,10.58,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,12,5
+12,longitudinal,60,50% RH,11.271,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,13,5
+13,longitudinal,60,50% RH,9.297,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,14,5
+14,longitudinal,60,50% RH,7.991,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,15,5
+15,longitudinal,60,50% RH,8.673,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,16,5
+16,longitudinal,80,50% RH,10.753,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,17,5
+17,longitudinal,80,50% RH,8.388,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,18,5
+18,longitudinal,80,50% RH,6.989,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,19,5
+19,longitudinal,80,50% RH,6.678,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,20,5
+20,longitudinal,80,50% RH,6.894,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,21,5
+21,longitudinal,100,50% RH,8.277,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,22,5
+22,longitudinal,100,50% RH,6.496,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,23,5
+23,longitudinal,100,50% RH,5.814,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,24,5
+24,longitudinal,100,50% RH,5.136,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,25,5
+25,longitudinal,100,50% RH,5.097,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,26,5
+26,longitudinal,20,Immersed,6.846,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,27,5
+27,longitudinal,20,Immersed,6.572,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,28,5
+28,longitudinal,20,Immersed,7.284,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,29,5
+29,longitudinal,20,Immersed,6.388,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,30,5
+30,longitudinal,20,Immersed,5.876,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,31,5
+31,longitudinal,40,Immersed,6.551,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,32,5
+32,longitudinal,40,Immersed,5.376,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,33,5
+33,longitudinal,40,Immersed,5.239,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,34,5
+34,longitudinal,40,Immersed,4.94,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,35,5
+35,longitudinal,40,Immersed,5.376,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,36,5
+36,longitudinal,60,Immersed,4.993,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,37,5
+37,longitudinal,60,Immersed,5.264,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,38,5
+38,longitudinal,60,Immersed,4.865,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,39,5
+39,longitudinal,60,Immersed,4.699,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,40,5
+40,longitudinal,60,Immersed,4.339,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,41,5
+41,longitudinal,80,Immersed,3.419,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,42,5
+42,longitudinal,80,Immersed,2.509,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,43,5
+43,longitudinal,80,Immersed,3.07,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,44,5
+44,longitudinal,80,Immersed,2.319,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,45,5
+45,longitudinal,80,Immersed,2.733,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,46,5
+46,longitudinal,100,Immersed,2.233,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,47,5
+47,longitudinal,100,Immersed,2.882,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,48,5
+48,longitudinal,100,Immersed,2.497,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,49,5
+49,longitudinal,100,Immersed,3.259,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,50,5
+50,longitudinal,100,Immersed,2.71775,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,51,5
+51,transverse,20,50% RH,3.7,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,52,5
+52,transverse,20,50% RH,3.421,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,53,5
+53,transverse,20,50% RH,3.579,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,54,5
+54,transverse,20,50% RH,3.525,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,55,5
+55,transverse,20,50% RH,3.59,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,56,5
+56,transverse,40,50% RH,2.734,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,57,5
+57,transverse,40,50% RH,2.397,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,58,5
+58,transverse,40,50% RH,1.838,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,59,5
+59,transverse,40,50% RH,1.719,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,60,5
+60,transverse,40,50% RH,1.999,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,61,5
+61,transverse,60,50% RH,0.245,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,62,5
+62,transverse,60,50% RH,0.156,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,63,5
+63,transverse,60,50% RH,0.213,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,64,5
+64,transverse,60,50% RH,0.183,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,65,5
+65,transverse,60,50% RH,0.19,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,66,5
+66,transverse,80,50% RH,0.08,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,67,5
+67,transverse,80,50% RH,0.073,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,68,5
+68,transverse,80,50% RH,0.094,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,69,5
+69,transverse,80,50% RH,0.089,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,70,5
+70,transverse,80,50% RH,0.085,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,71,5
+71,transverse,100,50% RH,0.086,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,72,5
+72,transverse,100,50% RH,0.088,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,73,5
+73,transverse,100,50% RH,0.053,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,74,5
+74,transverse,100,50% RH,0.058,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,75,5
+75,transverse,100,50% RH,0.054,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,76,5
+76,transverse,20,Immersed,0.872,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,77,5
+77,transverse,20,Immersed,0.735,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,78,5
+78,transverse,20,Immersed,0.552,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,79,5
+79,transverse,20,Immersed,0.641,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,80,5
+80,transverse,20,Immersed,0.662,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,81,5
+81,transverse,40,Immersed,0.286,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,82,5
+82,transverse,40,Immersed,0.089,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,83,5
+83,transverse,40,Immersed,0.09,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,84,5
+84,transverse,40,Immersed,0.063,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,85,5
+85,transverse,40,Immersed,0.07,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,86,5
+86,transverse,60,Immersed,0.04,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,87,5
+87,transverse,60,Immersed,0.047,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,88,5
+88,transverse,60,Immersed,0.031,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,89,5
+89,transverse,60,Immersed,0.025,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,90,5
+90,transverse,60,Immersed,0.04,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,91,5
+91,transverse,80,Immersed,0.024,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,92,5
+92,transverse,80,Immersed,0.017,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,93,5
+93,transverse,80,Immersed,0.022,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,94,5
+94,transverse,80,Immersed,0.03,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,95,5
+95,transverse,80,Immersed,0.019,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,96,5
+96,transverse,100,Immersed,0.02,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,97,5
+97,transverse,100,Immersed,0.021,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,98,5
+98,transverse,100,Immersed,0.022,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,99,5
+99,transverse,100,Immersed,0.016,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,100,5
+100,transverse,100,Immersed,0.027,10.17632/t7fr46vjcs.2,4-Tensile Property/Tensile modulus.csv,101,5

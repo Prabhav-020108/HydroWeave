@@ -1,0 +1,135 @@
+{
+  "dataset_doi": "10.17632/t7fr46vjcs.2",
+  "source_files": 211,
+  "solver_version": "1.1.0",
+  "rows": {
+    "vapour": 341,
+    "expansion": 49,
+    "mechanics": 100,
+    "diffusion": 864
+  },
+  "modulus": {
+    "version": "1.0",
+    "development_temperatures_c": [
+      20,
+      40,
+      80,
+      100
+    ],
+    "holdout_c": 60,
+    "development_count": 80,
+    "holdout_count": 20,
+    "selection": [
+      {
+        "penalty": 0.01,
+        "mae": 0.7386056006122722,
+        "rmse": 1.1394814192882345,
+        "r2": 0.9304560540530331
+      },
+      {
+        "penalty": 0.1,
+        "mae": 0.6606937153767055,
+        "rmse": 0.9970208776915257,
+        "r2": 0.9467581253626748
+      },
+      {
+        "penalty": 1.0,
+        "mae": 1.0088373573210263,
+        "rmse": 1.4665973237747858,
+        "r2": 0.8847962516817708
+      },
+      {
+        "penalty": 10.0,
+        "mae": 1.8083402790516196,
+        "rmse": 2.4268495032815105,
+        "r2": 0.6845500058249314
+      }
+    ],
+    "selected_penalty": 0.1,
+    "ridge": {
+      "mae": 0.5355888509101987,
+      "rmse": 0.739876930245446,
+      "r2": 0.965178891531607
+    },
+    "baseline": {
+      "mae": 0.7711693749999999,
+      "rmse": 0.9495321366212744,
+      "r2": 0.9426487410528798
+    },
+    "refit_coverage": 0,
+    "refit_mean_width_gpa": 0.28172089116801446
+  },
+  "thermal_properties": {
+    "glass": {
+      "label": "Borosilicate glass",
+      "rho": 2230,
+      "k": 1.2,
+      "cp": 830,
+      "reference": "SCHOTT BOROFLOAT 33. Density at 25 °C, conductivity at 90 °C, heat capacity over 20–100 °C.",
+      "url": "https://www.schott.com/en-us/products/borofloat/technical-details"
+    },
+    "steel": {
+      "label": "Stainless steel 304",
+      "rho": 7900,
+      "k": 15.0,
+      "cp": 475,
+      "reference": "Alleima SANMAC 304/304L. Reference properties at 20 °C.",
+      "url": "https://www.alleima.com/contentassets/4cbc883cc079401e8379e4764c662077/datasheet-sanmac-304304l-en-v2025-05-09-0637-version-1.pdf/download"
+    },
+    "aluminium": {
+      "label": "Aluminium 6061-T6",
+      "rho": 2700,
+      "k": 167.0,
+      "cp": 896,
+      "reference": "Kaiser 6061 sheet. Density and conductivity at 20 °C, heat capacity converted from 0.214 Btu/lb °F at 100 °C.",
+      "url": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1015/Kaiser_Aluminum_6061_Sheet_Coil_and_Plate.pdf"
+    }
+  },
+  "thermal_defaults": {
+    "material": "glass",
+    "thickness_mm": 20,
+    "initial_c": 25,
+    "target_c": 100,
+    "ramp_min": 10,
+    "hold_min": 30,
+    "ambient_c": 25,
+    "cool_min": 180,
+    "cooling": "still",
+    "name": "Thermal cycle"
+  },
+  "thermal_version": "1.0",
+  "expansion": {
+    "longitudinal": {
+      "slope": -0.005914924548844685,
+      "intercept": 0.057626968314124394,
+      "r2": 0.23801869258840871
+    },
+    "transverse": {
+      "slope": 0.133352856112755,
+      "intercept": 0.3861571111540023,
+      "r2": 0.8541347549142435
+    },
+    "min_max": [
+      0.6381,
+      24.33581
+    ]
+  },
+  "moisture_grid": {
+    "16": {
+      "error": 0.02204464600733924,
+      "balance": 1.1102230246251565e-14
+    },
+    "32": {
+      "error": 0.01102265232851301,
+      "balance": 3.1530333899354446e-14
+    },
+    "64": {
+      "error": 0.005511489476810636,
+      "balance": 1.439959262938828e-13
+    },
+    "128": {
+      "error": 0.001797201499785163,
+      "balance": 5.98965321785272e-13
+    }
+  }
+}

@@ -5,6 +5,7 @@ Licence and repository review dated 2 December 2026. The app uses the published 
 | Runtime dependency | Version | Licence and use |
 |---|---:|---|
 | [Streamlit](https://github.com/streamlit/streamlit) | 1.66.1 | Apache-2.0, application host and Components v2 |
+| [Three.js](https://github.com/mrdoob/three.js) | 0.160.1 | MIT, offline WebGL bench. The unmodified npm build is bundled in `static/three.module.min.js` with its [licence](static/three.LICENSE.txt). |
 | [Plotly.py / bundled Plotly.js](https://github.com/plotly/plotly.py) | 6.5.2 | MIT, chart rendering via the upstream Plotly.js distribution shipped with Plotly.py, served at runtime |
 | [NumPy](https://github.com/numpy/numpy) | 2.3.5 | BSD-3-Clause, arrays |
 | [SciPy](https://github.com/scipy/scipy) | 1.17.0 | BSD-3-Clause, least-squares and symmetric eigensolver |

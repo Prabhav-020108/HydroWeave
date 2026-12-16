@@ -17,8 +17,9 @@ from PIL import Image
 from evidence import DATA_URL, DOI, LAYUPS, MATERIAL, PHASES, ROOT, TENSILE_PREFIXES, UPLOAD_HEADER, diffusion_curves, manifest, measurements, read_upload, stress_curve
 from model import NOMINAL_THICKNESS, Scenario, run
 from mechanics import modulus_analysis
-from reports import BOUNDARY, payload
-from storage import list_studies, mutate, new_study, remove
+from reports import BOUNDARY, payload, thermal_payload
+from thermal import MATERIALS, ThermalScenario, solve_cycle
+from storage import list_studies, mutate, new_study, remove, save_observation
 
 st.set_page_config(page_title="HydroWeave · Material Research Lab", page_icon="💧",
                    layout="wide", initial_sidebar_state="collapsed")
@@ -35,11 +36,13 @@ if not asset.exists():
 frontend = ROOT / "frontend"
 mount = st.components.v2.component("hydroweave_ui", html='<div id="hydroweave"></div>',
                                     css=(frontend / "style.css").read_text(encoding="utf-8"),
-                                    js=(frontend / "app.js").read_text(encoding="utf-8"), isolate_styles=False)
+                                    js="\n".join((frontend / f).read_text(encoding="utf-8")
+                                                 for f in ("bench.js", "lab.js", "furnace.js", "thermal.js", "app.js")), isolate_styles=False)
 
 state = st.session_state
 for key, value in {"selected": None, "page": "research", "run_id": None,
-                   "export": None, "notice": None, "tensile": None}.items():
+                   "thermal_id": None, "thermal_peer": None,
+                   "export": None, "notice": None, "tensile": None, "lab_peer": None}.items():
     if key not in state:
         state[key] = value
 
@@ -67,6 +70,10 @@ def upload_for(record, scenario):
     return json.dumps(record["upload"]["curves"], sort_keys=True) if scenario.source == "upload" and record["upload"] else ""
 
 
+def runs_for(study, lab="moisture"):
+    return [r for r in study["scenarios"] if r.get("lab", "moisture") == lab] if study else []
+
+
 def stored_run(row):
     sc = Scenario(**row["config"])
     return solve(sc, row.get("uploaded_json", ""))
@@ -91,11 +98,17 @@ def on_action():
             if not record:
                 raise ValueError("This study is no longer available.")
             state.selected, state.page = record["id"], action.get("page", "setup")
-            state.run_id = record["scenarios"][-1]["id"] if record["scenarios"] else None
+            moisture, cycles = runs_for(record), runs_for(record, "thermal")
+            state.run_id = moisture[-1]["id"] if moisture else None
+            state.thermal_id = cycles[-1]["id"] if cycles else None
+            state.thermal_peer = None
+            if cycles and not moisture and "page" not in action:
+                state.page = "thermal"
             return
         if name == "create":
             record = new_study(action["title"], action.get("author", ""))
-            state.selected, state.page, state.run_id = record["id"], "setup", None
+            state.selected, state.page, state.run_id = record["id"], "thermal" if action.get("thermal") else "setup", None
+            state.thermal_id = state.thermal_peer = None
             notify("Study created.")
             return
         if name == "tensile":
@@ -124,7 +137,37 @@ def on_action():
         if record is None:
             raise ValueError("Create or open a study first.")
 
-        if name == "upload":
+        if name == "thermal_run":
+            cycle = ThermalScenario.from_form(action["config"])
+            solve_cycle(cycle)
+            entry = {"id": uuid4().hex, "lab": "thermal", "config": asdict(cycle)}
+            mutate(record["id"], lambda s: s["scenarios"].append(entry))
+            state.thermal_peer, state.thermal_id = state.thermal_id, entry["id"]
+            state.page = "thermal"
+            notify("Thermal cycle saved.")
+        elif name in {"thermal_select", "thermal_peer", "thermal_export"}:
+            row = next((r for r in runs_for(record, "thermal") if r["id"] == action["id"]), None)
+            if row is None:
+                raise ValueError("Choose a saved thermal cycle.")
+            if name == "thermal_select":
+                state.thermal_peer, state.thermal_id = state.thermal_id, row["id"]
+            elif name == "thermal_peer":
+                state.thermal_peer = row["id"]
+            else:
+                cycle = ThermalScenario(**row["config"])
+                file, mime, filename = thermal_payload(record, cycle, solve_cycle(cycle), action["format"])
+                state.export = {"token": uuid4().hex, "filename": filename, "mime": mime, "data": encoded(file)}
+        elif name == "observation":
+            selected_id = state.thermal_id if state.page == "thermal" else state.run_id
+            if action["id"] != selected_id:
+                raise ValueError("Select the run again before saving.")
+            save_observation(record["id"], selected_id, action["reading"], action["note"])
+            notify("Observation saved to the lab notebook.")
+        elif name == "lab_peer":
+            if not any(row["id"] == action["id"] != state.run_id for row in runs_for(record)):
+                raise ValueError("Choose a second run in this study.")
+            state.lab_peer = action["id"]
+        elif name == "upload":
             curves = read_upload(action["filename"], action["content"], action.get("mapping", {}))
             mutate(record["id"], lambda s: s.update(upload={"name": action["filename"], "curves": curves}))
             notify(f"Imported {sum(map(len, curves.values()))} measurements across {len(curves)} specimens.")
@@ -154,7 +197,7 @@ def on_action():
                     notify("Inputs passed the solver checks." + (" " + " ".join(result["warnings"]) if result["warnings"] else ""))
                     mutate(record["id"], lambda s: s.update(draft=asdict(sc)))
                 else:
-                    entry = {"id": uuid4().hex, "config": asdict(sc), "uploaded_json": upload_json}
+                    entry = {"id": uuid4().hex, "lab": "moisture", "config": asdict(sc), "uploaded_json": upload_json}
                     def save_run(s):
                         s["draft"] = asdict(sc)
                         s["scenarios"].append(entry)
@@ -162,11 +205,11 @@ def on_action():
                     state.run_id, state.page = entry["id"], "lab"
                     notify("Simulation completed.")
         elif name == "select_run":
-            if not any(row["id"] == action["id"] for row in record["scenarios"]):
+            if not any(row["id"] == action["id"] for row in runs_for(record)):
                 raise ValueError("Choose a saved simulation.")
             state.run_id = action["id"]
         elif name == "export":
-            row = next((r for r in record["scenarios"] if r["id"] == action["id"]), None)
+            row = next((r for r in runs_for(record) if r["id"] == action["id"]), None)
             if row is None:
                 raise ValueError("Run a simulation before exporting its results.")
             result = stored_run(row)
@@ -188,11 +231,12 @@ def asset_links():
 
 studies = list_studies()
 active = next((row for row in studies if row["id"] == state.selected), None)
-run_row = next((row for row in active["scenarios"] if row["id"] == state.run_id), None) if active else None
+moisture = runs_for(active)
+run_row = next((row for row in moisture if row["id"] == state.run_id), None)
 result = stored_run(run_row) if run_row and state.page in {"lab", "results", "reports"} else None
 comparisons = []
 if active and state.page == "results":
-    for row in active["scenarios"]:
+    for row in moisture:
         other = stored_run(row)
         comparisons.append({k: other[k] for k in ("times", "average", "doi", "warnings")} |
                            {"id": row["id"], "config": row["config"]})
@@ -202,7 +246,7 @@ data = {
     "page": state.page, "assets": asset_links(), "selected": state.selected, "active": None,
     "summaries": [{k: s[k] for k in ("id", "title", "author", "archived", "updated")} |
                   {"runs": len(s["scenarios"]), "layup": (s["draft"] or {}).get("layup", "8"),
-                   "has_upload": bool(s["upload"])} for s in studies],
+                   "thermal_count": len(runs_for(s, "thermal")), "has_upload": bool(s["upload"])} for s in studies],
     "run": result, "run_id": state.run_id, "run_config": run_row["config"] if run_row else None,
     "comparisons": comparisons, "notice": state.notice, "export": state.export,
     "tensile": state.tensile, "source_doi": DOI, "data_url": DATA_URL, "boundary": BOUNDARY,
@@ -217,13 +261,37 @@ data = {
 }
 if active:
     data["active"] = {k: active[k] for k in ("id", "title", "author", "draft", "image")}
-    data["active"]["scenarios"] = [{"id": row["id"], "config": row["config"]} for row in active["scenarios"]]
+    data["active"]["scenarios"] = [{"id": row["id"], "config": row["config"]} for row in moisture]
     if active["upload"]:
         up = active["upload"]
         data["active"]["upload"] = {"name": up["name"], "curves": len(up["curves"]),
                                      "horizon": max(p[-1]["t"] for p in up["curves"].values()),
                                      "preview": [dict(pt, specimen=specimen) for specimen, rows in up["curves"].items()
                                                  for pt in rows][:8]}
+if state.page == "thermal":
+    cycles = runs_for(active, "thermal")
+    data["thermal"] = {"materials": MATERIALS, "defaults": asdict(ThermalScenario()),
+                       "runs": [{"id": r["id"], "config": r["config"]} for r in cycles]}
+    if cycles:
+        current = next((r for r in cycles if r["id"] == state.thermal_id), cycles[-1])
+        state.thermal_id = current["id"]
+        data["thermal"].update(id=current["id"], config=current["config"],
+                               result=solve_cycle(ThermalScenario(**current["config"])),
+                               notes=current.get("observations", []))
+        peers = [r for r in cycles if r["id"] != current["id"]]
+        if peers:
+            peer = next((r for r in peers if r["id"] == state.thermal_peer), peers[-1])
+            data["thermal"]["peer"] = {"id": peer["id"], "config": peer["config"],
+                                       "result": solve_cycle(ThermalScenario(**peer["config"]))}
+if result and state.page == "lab":
+    data["observations"] = run_row.get("observations", [])
+    data["expansion"] = all_measurements["expansion"]
+    peers = [row for row in moisture if row["id"] != state.run_id]
+    if peers:
+        peer = next((row for row in peers if row["id"] == state.lab_peer), peers[-1])
+        field = stored_run(peer)
+        data["peer"] = {k: field[k] for k in ("times", "average", "profile", "initial", "surface", "warnings")} | {
+            "id": peer["id"], "config": peer["config"]}
 if state.page in {"results", "data"}:
     data["evidence"] = all_measurements
     data["modulus_analysis"] = modulus_analysis()

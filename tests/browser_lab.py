@@ -1,0 +1,140 @@
+"""Virtual Lab integration checks. Use a disposable HYDROWEAVE_DB on the server."""
+import os
+from uuid import uuid4
+
+from playwright.sync_api import expect, sync_playwright
+
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(executable_path=os.environ.get("HYDROWEAVE_TEST_CHROMIUM"),
+                                args=["--enable-unsafe-swiftshader"])
+    page = browser.new_page(viewport={"width": 1380, "height": 920})
+    errors = []
+    page.on("pageerror", lambda e: errors.append(e.stack))
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
+    page.set_default_timeout(15000)
+    url = os.environ.get("HYDROWEAVE_TEST_URL", "http://127.0.0.1:8501")
+    title = "Stations " + uuid4().hex[:8]
+    page.goto(url)
+
+    def click(name):
+        page.get_by_role("button", name=name, exact=True).click()
+
+    def slider(name):
+        return page.get_by_role("slider", name=name, exact=True)
+
+    click("New Research Study")
+    page.get_by_label("Study title").fill(title)
+    click("Create Study")
+    click("Run Simulation")
+    expect(page.get_by_role("heading", name="Immersion bath")).to_be_visible()
+    expect(page.locator(".bench-fallback")).to_be_hidden()
+    expect(page.locator(".bench-stage canvas")).to_be_visible()
+    click("Rotate left")
+    click("Zoom in")
+    page.get_by_label("Separate plies").check()
+    click("Immerse specimen")
+    expect(page.locator(".bench-tag")).to_have_text("Immersed")
+    click("Play solver frames")
+    expect(page.locator("[data-average]")).not_to_have_text("0%")
+    page.get_by_label("Playback speed").select_option("2")
+    before = slider("Simulation time").input_value()
+    expect(slider("Simulation time")).not_to_have_value(before)
+    click("Pause playback")
+    click("Reset to time zero")
+    click("Moisture probes")
+    for _ in range(5):
+        slider("Simulation time").press("ArrowRight")
+    readings = page.locator(".probe-value output")
+    expect(readings.first).to_contain_text("11.2807%")
+    expect(readings.last).to_contain_text("0.2706%")
+    click("A")
+    expect(page.locator("[data-answer]")).to_contain_text("Correct")
+    slider("Probe A depth").press("Home")
+    expect(readings.first).to_contain_text("0.004375 mm")
+    box = page.locator("[data-section]").bounding_box()
+    page.mouse.move(box["x"] + 40, box["y"] + 1)
+    page.mouse.down()
+    page.mouse.move(box["x"] + 40, box["y"] + box["height"] - 1)
+    page.mouse.up()
+    expect(slider("Probe A depth")).to_have_value("63")
+    click("Record observation")
+    page.get_by_label("Notes (optional)").fill("Across <both> faces")
+    click("Save observation")
+    click("Lab notebook (1)")
+    expect(page.get_by_role("dialog")).to_contain_text("Across <both> faces")
+    with page.expect_download() as event:
+        click("Download summary")
+    summary = event.value.path().read_text(encoding="utf-8")
+    assert "Across <both> faces" in summary and "0.555625 mm" in summary
+    click("Compare runs")
+    expect(page.get_by_text("Add a second specimen")).to_be_visible()
+    click("Change Parameters")
+    page.get_by_label("Exposure protocol").select_option("cycle10")
+    page.get_by_label("Exposure time (min)", exact=True).fill("720")
+    page.get_by_label("Scenario name").fill("Shorter exposure")
+    click("Run Simulation")
+    click("Compare runs")
+    slider("Simulation time").press("End")
+    expect(page.locator("[data-time]")).to_have_text("720 / 720 min")
+    # The longer run has no frame at 720 min. Its interpolated value must use elapsed time.
+    expect(page.locator("[data-dual-avg]")).to_have_text(["Mean 13.0789%", "Mean 13.3519%"])
+    expect(page.locator("[data-difference]")).to_contain_text("-0.273 percentage points")
+    click("Balance")
+    page.get_by_label("Published specimen").select_option("8-1")
+    click("Weigh reference")
+    expect(page.locator("[data-weight]")).to_have_text("518 mg")
+    slider("Mass record").press("ArrowRight")
+    expect(page.locator("[data-weight]")).to_have_text("535 mg")
+    expect(page.locator("[data-gain]")).to_contain_text("3.28185%")
+    click("Swelling")
+    slider("Expansion row").press("End")
+    expect(page.locator("[data-strain]")).to_contain_text("2.70867%")
+    click("Microscope")
+    click("Interface")
+    slider("Zoom").press("End")
+    expect(page.locator("[data-zoom-label]")).to_have_text("4×")
+    click("Tensile test")
+    click("Load specimen L-20-dry-1")
+    click("Start test")
+    expect(page.locator("[data-position]")).not_to_have_text("CSV row 2")
+    click("Pause test")
+    slider("Tensile record").press("End")
+    expect(page.locator("[data-load]")).to_contain_text("109.66167 MPa")
+    click("Rewind")
+    expect(page.locator("[data-position]")).to_have_text("CSV row 2")
+    page.set_viewport_size({"width": 390, "height": 844})
+    for name in ("Tensile test", "3D bench", "Compare runs", "Moisture probes",
+                 "Balance", "Swelling", "Microscope", "Field views"):
+        click(name)
+        assert page.locator("#hydroweave").evaluate("el=>el.scrollWidth<=el.clientWidth"), name
+    click("Profile")
+    expect(page.locator('[data-chart="profile"] .ytitle')).to_be_visible()
+    page.set_viewport_size({"width": 1280, "height": 800})
+    page.add_init_script("""const get = HTMLCanvasElement.prototype.getContext;
+        HTMLCanvasElement.prototype.getContext = function(name,...args) {
+          return name === 'webgl2' ? null : get.call(this,name,...args);
+        };""")
+    page.reload()
+    click("Open " + title)
+    click("Virtual Lab")
+    expect(page.locator(".bench-fallback")).to_contain_text("Lightweight section")
+    page.get_by_label("Saved run").select_option(index=0)
+    click("Lab notebook (1)")
+    expect(page.get_by_role("dialog")).to_contain_text("Across <both> faces")
+    click("Close dialog")
+    click("Change Parameters")
+    page.get_by_label("Exposure protocol").select_option("desorb")
+    click("Run Simulation")
+    expect(page.get_by_role("heading", name="Conditioning chamber")).to_be_visible()
+    click("Place specimen")
+    click("Balance")
+    expect(page.locator("[data-weight]")).to_have_text("592 mg")
+    click("Weigh reference")
+    expect(page.locator("[data-weight]")).to_have_text("518 mg")
+    click("Moisture probes")
+    click("A")
+    expect(page.locator("[data-answer]")).to_contain_text("Correct")
+    assert not errors, errors
+    browser.close()
+    print("Virtual Lab checks passed.")

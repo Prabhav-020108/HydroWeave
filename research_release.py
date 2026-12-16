@@ -90,6 +90,9 @@ def make_poster(path, baseline, expansion, modulus):
 
 
 def generate(output, poster=None):
+    from research_checks import sensitivity, thermal_checks, thermal_study
+    from thermal import MATERIALS, VERSION as thermal_version, ThermalScenario
+    from dataclasses import asdict
     verify_sources()
     output.mkdir(parents=True, exist_ok=True)
     evidence = measurements()
@@ -126,7 +129,13 @@ def generate(output, poster=None):
                "rows": {**{key: len(value) for key, value in evidence.items()}, "diffusion": len(diffusion)},
                "expansion_slope_pct_strain_per_pct_moisture": slopes, "diffusion": validation,
                "modulus": {key: value for key, value in modulus.items() if key != "predictions"}}
-    (output / "validation.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    thermal = {"version": thermal_version, "properties": MATERIALS, "defaults": asdict(ThermalScenario()),
+               "study": thermal_study(), "verification": thermal_checks()}
+    for key in ("study", "verification"):
+        (output / f"thermal_{key}.csv").write_text(csv_text(thermal[key]), encoding="utf-8", newline="")
+    summary["thermal"] = thermal
+    (output / "sensitivity.json").write_text(json.dumps(sensitivity(), allow_nan=False), encoding="utf-8")
+    (output / "validation.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     if poster is not None:
         make_poster(poster, baseline, expansion, modulus)
     return summary
